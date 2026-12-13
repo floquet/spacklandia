@@ -31,6 +31,9 @@ class Sprng(AutotoolsPackage):
 
     depends_on("mpi", when="+mpi")
 
+    patch("sprng-ignore.patch")
+    patch("sprng-identity.patch")
+
     def url_for_version(self, version):
         url = "http://www.sprng.org/Version{0}/sprng{1}.tar.bz2"
         return url.format(version, version.up_to(1))
