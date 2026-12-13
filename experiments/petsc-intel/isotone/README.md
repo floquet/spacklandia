@@ -1,0 +1,86 @@
+# Intel PETSc: SLATE compiler failure
+
+## Objective
+
+Build PETSc 3.26.1 with a comprehensive Intel oneAPI
+scientific software toolchain.
+
+## Configuration
+
+- Date: 2026-12-13
+- Host: isotone
+- Architecture: Skylake
+- OS: Ubuntu 26.04
+- PETSc: 3.26.1 (elduxd5)
+- Intel oneAPI: 2026.2.0
+- Intel MPI: 2021.19.0
+- Intel MKL: 2026.2.0
+- SLATE: 2025.05.28 (vtw5wwj)
+
+## Concretization
+
+Successful selection of Intel MKL as the provider of
+BLAS, LAPACK and ScaLAPACK.
+
+No OpenBLAS, Netlib ScaLAPACK or LLVM package dependencies.
+
+See [concretization](petsc-intel-final-spec.txt).
+
+## Installation
+
+All attempted dependency installations succeeded except SLATE.
+STRUMPACK and PETSc remain unbuilt.
+
+See [installation log](petsc-intel-install.txt).
+
+## Failure signature
+
+- Translation unit: gesv_rbt.cc
+- Compiler: Intel icpx 2026.2.0
+- Phase: code generation
+- Pass: Greedy Register Allocator
+- Routine: llvm::SplitEditor::deleteRematVictims()
+- Signal: SIGSEGV
+- Exit status: 139
+
+## Independent reproduction
+
+The Intel-generated crash reproducer reproduces the failure
+outside Spack.
+
+Original reproducer preserved without modification.
+
+## Optimization experiment
+
+Only the explicit optimization-level argument in the
+generated compiler invocation was changed.
+
+| Optimization | Exit status | Result |
+|---|---:|---|
+| -O3 | 139 | SIGSEGV |
+| -O2 | 139 | SIGSEGV |
+| -O1 | 139 | SIGSEGV |
+| -O0 | 0 | Success |
+
+### Evidence
+
+- [Original invocation](icpx-5291c9d51b/gesv_rbt-c1262e.sh)
+- [-O3 log](icpx-5291c9d51b/reproduce-O3.log)
+- [-O2 log](icpx-5291c9d51b/reproduce-O2.log)
+- [-O1 log](icpx-5291c9d51b/reproduce-O1.log)
+- [-O0 log](icpx-5291c9d51b/reproduce-O0.log)
+
+## Preliminary conclusion
+
+The evidence indicates a reproducible compiler backend defect.
+
+Disabling optimization is a candidate workaround.
+The experiment retains other explicit backend flags from
+the original reproducer.
+
+A complete SLATE build and numerical validation remain pending.
+
+## Upstream reporting
+
+Candidate Spack issue and Intel compiler bug report.
+Neither has been submitted.
