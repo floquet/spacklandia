@@ -1,0 +1,17 @@
+==> No patches needed for sprng
+==> sprng: Executing phase: 'autoreconf'
+==> sprng: Executing phase: 'configure'
+==> [2026-12-12-21:07:54.573856] Find (max depth = None): ['/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/lib'] ['libmpich.so']
+==> [2026-12-12-21:07:54.573978] Find complete: ['/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/lib'] ['libmpich.so']
+Traceback (most recent call last):
+  File "/home/dantopa/spacktivity/spack-isotone/lib/spack/spack/installer/build.py", line 806, in _install
+    phase.execute()
+    ~~~~~~~~~~~~~^^
+  File "/home/dantopa/spacktivity/spack-isotone/lib/spack/spack/builder.py", line 390, in execute
+    callback(self.builder)
+    ~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/dantopa/spacktivity/spack-isotone/lib/spack/spack/builder.py", line 308, in _wrapped
+    return fn(builder.pkg_with_dispatcher)
+  File "/home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin/packages/sprng/package.py", line 59, in mpicxx_check
+    raise RuntimeError(msg)
+RuntimeError: SPRNG requires a mpi Cxx bindings to build

@@ -1,0 +1,660 @@
+==> Using cached archive: /mnt/tethys/spacktivity/spack_mirror/_source-cache/archive/91/9172a495472cc24893e7489ce9b5654300dc60cba4430e436ce50d28eb749a66.tar.bz2
+==> No patches needed for sprng
+==> sprng: Executing phase: 'autoreconf'
+==> sprng: Executing phase: 'configure'
+==> [2026-12-12-21:14:27.699469] Find (max depth = None): ['/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'] ['configure']
+==> [2026-12-12-21:14:27.700275] Find complete: ['/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'] ['configure']
+==> [2026-12-12-21:14:27.700427] FILTER FILE: /home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/configure [replacing "^(\s*if test x-L = )("\$p" \|\|\s*)$"]
+==> [2026-12-12-21:14:27.709663] FILTER FILE: /home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/configure [replacing "^(\s*test x-R = )("\$p")(; then\s*)$"]
+==> [2026-12-12-21:14:27.718790] FILTER FILE: /home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/configure [replacing "^(\s*test \$p = "-R")(; then\s*)$"]
+==> [2026-12-12-21:14:27.727865] FILTER FILE: /home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/configure [replacing "lt_cv_apple_cc_single_mod=no"]
+==> [2026-12-12-21:14:27.737841] Find (max depth = None): ['/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/lib'] ['libmpich.so']
+==> [2026-12-12-21:14:27.737955] Find complete: ['/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/lib'] ['libmpich.so']
+==> [2026-12-12-21:14:27.738219] /home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/configure --prefix=/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot --with-mpi --with-fortran LIBS=-lmpich CC=/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc CXX=/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx FC=/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 F77=/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... ./install-sh -c -d
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for style of include used by make... GNU
+checking whether to compile using MPI... yes
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx accepts -g... yes
+checking dependency style of /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx... gcc3
+checking for function MPI_Init... yes
+checking for mpi.h... yes
+checking for gcc... /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc
+checking whether we are using the GNU C compiler... yes
+checking whether /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc accepts -g... yes
+checking for /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc option to accept ISO C89... none needed
+checking whether /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc understands -c and -o together... yes
+checking dependency style of /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc... gcc3
+checking how to run the C preprocessor... /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicc -E
+checking whether to compile using MPI... yes
+checking whether we are using the GNU Fortran 77 compiler... yes
+checking whether /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 accepts -g... yes
+checking for function MPI_INIT... yes
+checking for mpif.h... yes
+checking how to get verbose linking output from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90... -v
+checking for Fortran 77 libraries of /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90...  -L/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/lib -L/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/binutils-2.47-qzsyhz7sa4h4wombirpmzqjfpamunlrl/bin -L/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0 -L/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib64 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../.. -L/lib -L/usr/lib -lmpich -lmpifort -lmpi -lgfortran -lm -latomic_asneeded -lquadmath
+checking for main in -lm... yes
+checking for ranlib... ranlib
+checking for bash... /bin/bash
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking limits.h usability... yes
+checking limits.h presence... yes
+checking for limits.h... yes
+checking stddef.h usability... yes
+checking stddef.h presence... yes
+checking for stddef.h... yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking size of long int... 8
+checking fft.h usability... no
+checking fft.h presence... no
+checking for fft.h... no
+checking for dzfft2dui... no
+checking whether byte ordering is bigendian... no
+checking size of int *... 8
+checking size of double... 8
+checking size of float... 4
+checking for dummy main to link with Fortran 77 libraries... none
+checking for Fortran 77 name-mangling scheme... lower case, underscore, no extra underscore
+checking for stdbool.h that conforms to C99... no
+checking for _Bool... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for size_t... yes
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking for stdlib.h... (cached) yes
+checking for GNU libc compatible malloc... yes
+checking for working memcmp... yes
+checking for memset... yes
+checking for pow... yes
+checking for sqrt... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating include/Makefile
+config.status: creating lib/Makefile
+config.status: creating SRC/Makefile
+config.status: creating SRC/cmrg/Makefile
+config.status: creating SRC/lcg/Makefile
+config.status: creating SRC/lcg64/Makefile
+config.status: creating SRC/lfg/Makefile
+config.status: creating SRC/mlfg/Makefile
+config.status: creating SRC/pmlcg/Makefile
+config.status: creating check/Makefile
+config.status: creating check/lcg/Makefile
+config.status: creating check/lcg/F77/Makefile
+config.status: creating check/lfg/Makefile
+config.status: creating check/lfg/F77/Makefile
+config.status: creating check/mlfg/Makefile
+config.status: creating check/mlfg/F77/Makefile
+config.status: creating check/cmrg/Makefile
+config.status: creating check/cmrg/F77/Makefile
+config.status: creating check/lcg64/Makefile
+config.status: creating check/lcg64/F77/Makefile
+config.status: creating check/pmlcg/Makefile
+config.status: creating check/pmlcg/F77/Makefile
+config.status: creating TESTS/Makefile
+config.status: creating TESTS/mpitests/Makefile
+config.status: creating TESTS/testu01/Makefile
+config.status: creating EXAMPLES/Makefile
+config.status: creating EXAMPLES/mpisprng/Makefile
+config.status: creating EXAMPLES/F77/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+==> [2026-12-12-21:14:38.953099] Find (max depth = None): ['/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'] ['libtool']
+==> [2026-12-12-21:14:38.957129] Find complete: ['/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'] ['libtool']
+==> sprng: Executing phase: 'build'
+==> [2026-12-12-21:14:38.957913] /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make V=1
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make  all-recursive
+make[1]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'
+Making all in SRC
+make[2]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC'
+Making all in .
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC'
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-sprng.o -MD -MP -MF .deps/libsprng_a-sprng.Tpo -c -o libsprng_a-sprng.o `test -f 'sprng.cpp' || echo './'`sprng.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-sprng_cpp.o -MD -MP -MF .deps/libsprng_a-sprng_cpp.Tpo -c -o libsprng_a-sprng_cpp.o `test -f 'sprng_cpp.cpp' || echo './'`sprng_cpp.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-fwrap.o -MD -MP -MF .deps/libsprng_a-fwrap.Tpo -c -o libsprng_a-fwrap.o `test -f 'fwrap.cpp' || echo './'`fwrap.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-primes_64.o -MD -MP -MF .deps/libsprng_a-primes_64.Tpo -c -o libsprng_a-primes_64.o `test -f 'primes_64.cpp' || echo './'`primes_64.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-primes_32.o -MD -MP -MF .deps/libsprng_a-primes_32.Tpo -c -o libsprng_a-primes_32.o `test -f 'primes_32.cpp' || echo './'`primes_32.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-cputime.o -MD -MP -MF .deps/libsprng_a-cputime.Tpo -c -o libsprng_a-cputime.o `test -f 'cputime.cpp' || echo './'`cputime.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-makeseed.o -MD -MP -MF .deps/libsprng_a-makeseed.Tpo -c -o libsprng_a-makeseed.o `test -f 'makeseed.cpp' || echo './'`makeseed.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-memory.o -MD -MP -MF .deps/libsprng_a-memory.Tpo -c -o libsprng_a-memory.o `test -f 'memory.cpp' || echo './'`memory.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-communicate.o -MD -MP -MF .deps/libsprng_a-communicate.Tpo -c -o libsprng_a-communicate.o `test -f 'communicate.cpp' || echo './'`communicate.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-store.o -MD -MP -MF .deps/libsprng_a-store.Tpo -c -o libsprng_a-store.o `test -f 'store.cpp' || echo './'`store.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-basic.o -MD -MP -MF .deps/libsprng_a-basic.Tpo -c -o libsprng_a-basic.o `test -f 'basic.cpp' || echo './'`basic.cpp
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-info.o -MD -MP -MF .deps/libsprng_a-info.Tpo -c -o libsprng_a-info.o `test -f 'info.cpp' || echo './'`info.cpp
+mv -f .deps/libsprng_a-cputime.Tpo .deps/libsprng_a-cputime.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-bigrat.o -MD -MP -MF .deps/libsprng_a-bigrat.Tpo -c -o libsprng_a-bigrat.o `test -f 'bigrat.cpp' || echo './'`bigrat.cpp
+mv -f .deps/libsprng_a-makeseed.Tpo .deps/libsprng_a-makeseed.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-bignum.o -MD -MP -MF .deps/libsprng_a-bignum.Tpo -c -o libsprng_a-bignum.o `test -f 'bignum.cpp' || echo './'`bignum.cpp
+mv -f .deps/libsprng_a-primes_32.Tpo .deps/libsprng_a-primes_32.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-lcg.o -MD -MP -MF .deps/libsprng_a-lcg.Tpo -c -o libsprng_a-lcg.o `test -f '../SRC/lcg/lcg.cpp' || echo './'`../SRC/lcg/lcg.cpp
+mv -f .deps/libsprng_a-primes_64.Tpo .deps/libsprng_a-primes_64.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-lcg64.o -MD -MP -MF .deps/libsprng_a-lcg64.Tpo -c -o libsprng_a-lcg64.o `test -f '../SRC/lcg64/lcg64.cpp' || echo './'`../SRC/lcg64/lcg64.cpp
+mv -f .deps/libsprng_a-communicate.Tpo .deps/libsprng_a-communicate.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-lfg.o -MD -MP -MF .deps/libsprng_a-lfg.Tpo -c -o libsprng_a-lfg.o `test -f '../SRC/lfg/lfg.cpp' || echo './'`../SRC/lfg/lfg.cpp
+../SRC/lcg/lcg.cpp:34:9: warning: 'VERSION' redefined
+   34 | #define VERSION "00"
+      |         ^~~~~~~
+In file included from ../SRC/sprng.h:7,
+                 from ../SRC/lcg/lcg.cpp:24:
+/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/config.h:119:9: note: this is the location of the previous definition
+  119 | #define VERSION "5"
+      |         ^~~~~~~
+../SRC/lfg/lfg.cpp:127:9: warning: 'VERSION' redefined
+  127 | #define VERSION "00"
+      |         ^~~~~~~
+In file included from ../SRC/sprng.h:7,
+                 from ../SRC/lfg/lfg.cpp:75:
+/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/config.h:119:9: note: this is the location of the previous definition
+  119 | #define VERSION "5"
+      |         ^~~~~~~
+basic.cpp: In function 'BIGNUM_ARRAY_TYPE minus(BigNum*, long int)':
+basic.cpp:95:26: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+   95 |     result.list[count] = "0";
+      |                          ^~~
+basic.cpp: In function 'BIGNUM_ARRAY_TYPE mult_reduce(BigNum*, BIGNUM_ARRAY_TYPE, BigNum*)':
+basic.cpp:119:27: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  119 |     result.list[count2] = "0";
+      |                           ^~~
+basic.cpp:132:37: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  132 |               result.list[count2] = "0";
+      |                                     ^~~
+basic.cpp: In function 'BIGNUM_ARRAY_TYPE find_denom(BigNum*, long int, BigNum*)':
+basic.cpp:155:23: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  155 |     oldones.list[0] = "1";
+      |                       ^~~
+basic.cpp: In function 'void mu_eval(BigNum*, BigNum*, BIGNUM_ARRAY_TYPE)':
+basic.cpp:173:13: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  173 |   *result = "0";
+      |             ^~~
+basic.cpp:174:9: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  174 |   val = "1";
+      |         ^~~
+basic.cpp: In function 'BigNum find_M(BigNum*, BigNum*, BIGNUM_ARRAY_TYPE, BIGNUM_ARRAY_TYPE, BIGNUM_ARRAY_TYPE, BigRat*)':
+basic.cpp:311:12: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  311 |   *guess = "11";
+      |            ^~~~
+basic.cpp:312:16: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  312 |   current_mu = "1";
+      |                ^~~
+In file included from basic.cpp:4:
+basic.cpp: In function 'void init_rel_prime(REL_PRIME_TABLE*, BigNum*)':
+info.h:9:21: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+    9 | #define  MAGIC_NUM  "222222222222222"
+      |                     ^~~~~~~~~~~~~~~~~
+basic.cpp:337:9: note: in expansion of macro 'MAGIC_NUM'
+  337 |   num = MAGIC_NUM;
+      |         ^~~~~~~~~
+info.h:10:21: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+   10 | #define  MAGIC_DEN  "60454F554C0000"
+      |                     ^~~~~~~~~~~~~~~~
+basic.cpp:338:11: note: in expansion of macro 'MAGIC_DEN'
+  338 |   denom = MAGIC_DEN;
+      |           ^~~~~~~~~
+basic.cpp: In function 'int rel_prime(BigNum*, BigNum*, REL_PRIME_TABLE)':
+basic.cpp:383:13: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  383 |   *result = "0";
+      |             ^~~
+basic.cpp: In function 'void prim_elt(BigNum*, BigNum*, REL_PRIME_TABLE)':
+basic.cpp:408:7: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+  408 |   x = "2";
+      |       ^~~
+mv -f .deps/libsprng_a-memory.Tpo .deps/libsprng_a-memory.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-mlfg.o -MD -MP -MF .deps/libsprng_a-mlfg.Tpo -c -o libsprng_a-mlfg.o `test -f '../SRC/mlfg/mlfg.cpp' || echo './'`../SRC/mlfg/mlfg.cpp
+mv -f .deps/libsprng_a-sprng_cpp.Tpo .deps/libsprng_a-sprng_cpp.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-pmlcg.o -MD -MP -MF .deps/libsprng_a-pmlcg.Tpo -c -o libsprng_a-pmlcg.o `test -f '../SRC/pmlcg/pmlcg.cpp' || echo './'`../SRC/pmlcg/pmlcg.cpp
+mv -f .deps/libsprng_a-info.Tpo .deps/libsprng_a-info.Po
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I../SRC -I.  -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/include -I. -I. -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src -I/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src    -DSPRNG_MPI    -g -O2 -Wno-deprecated -DLONG64=long -MT libsprng_a-cmrg.o -MD -MP -MF .deps/libsprng_a-cmrg.Tpo -c -o libsprng_a-cmrg.o `test -f '../SRC/cmrg/cmrg.cpp' || echo './'`../SRC/cmrg/cmrg.cpp
+mv -f .deps/libsprng_a-fwrap.Tpo .deps/libsprng_a-fwrap.Po
+mv -f .deps/libsprng_a-sprng.Tpo .deps/libsprng_a-sprng.Po
+mv -f .deps/libsprng_a-store.Tpo .deps/libsprng_a-store.Po
+mv -f .deps/libsprng_a-bigrat.Tpo .deps/libsprng_a-bigrat.Po
+../SRC/mlfg/mlfg.cpp:34:9: warning: 'VERSION' redefined
+   34 | #define VERSION "00"
+      |         ^~~~~~~
+In file included from ../SRC/sprng.h:7,
+                 from ../SRC/mlfg/mlfg.cpp:26:
+/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/config.h:119:9: note: this is the location of the previous definition
+  119 | #define VERSION "5"
+      |         ^~~~~~~
+../SRC/pmlcg/pmlcg.cpp:76:9: warning: 'VERSION' redefined
+   76 | #define VERSION "00"
+      |         ^~~~~~~
+In file included from ../SRC/sprng.h:7,
+                 from ../SRC/pmlcg/pmlcg.cpp:35:
+/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/config.h:119:9: note: this is the location of the previous definition
+  119 | #define VERSION "5"
+      |         ^~~~~~~
+../SRC/cmrg/cmrg.cpp:38:9: warning: 'VERSION' redefined
+   38 | #define VERSION "00"
+      |         ^~~~~~~
+In file included from ../SRC/sprng.h:7,
+                 from ../SRC/cmrg/cmrg.cpp:29:
+/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/config.h:119:9: note: this is the location of the previous definition
+  119 | #define VERSION "5"
+      |         ^~~~~~~
+mv -f .deps/libsprng_a-lcg.Tpo .deps/libsprng_a-lcg.Po
+mv -f .deps/libsprng_a-basic.Tpo .deps/libsprng_a-basic.Po
+mv -f .deps/libsprng_a-lcg64.Tpo .deps/libsprng_a-lcg64.Po
+mv -f .deps/libsprng_a-lfg.Tpo .deps/libsprng_a-lfg.Po
+mv -f .deps/libsprng_a-cmrg.Tpo .deps/libsprng_a-cmrg.Po
+mv -f .deps/libsprng_a-mlfg.Tpo .deps/libsprng_a-mlfg.Po
+mv -f .deps/libsprng_a-pmlcg.Tpo .deps/libsprng_a-pmlcg.Po
+mv -f .deps/libsprng_a-bignum.Tpo .deps/libsprng_a-bignum.Po
+rm -f libsprng.a
+ar cru libsprng.a libsprng_a-sprng.o libsprng_a-sprng_cpp.o libsprng_a-fwrap.o libsprng_a-primes_64.o libsprng_a-primes_32.o libsprng_a-cputime.o libsprng_a-makeseed.o libsprng_a-memory.o libsprng_a-communicate.o libsprng_a-store.o libsprng_a-basic.o libsprng_a-info.o libsprng_a-bigrat.o libsprng_a-bignum.o libsprng_a-lcg.o libsprng_a-lcg64.o libsprng_a-lfg.o libsprng_a-mlfg.o libsprng_a-pmlcg.o libsprng_a-cmrg.o 
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib libsprng.a
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC'
+Making all in lfg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lfg'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lfg'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lfg'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lfg'
+Making all in lcg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg'
+Making all in lcg64
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg64'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg64'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg64'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/lcg64'
+Making all in mlfg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/mlfg'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/mlfg'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/mlfg'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/mlfg'
+Making all in cmrg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/cmrg'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/cmrg'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/cmrg'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/cmrg'
+Making all in pmlcg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/pmlcg'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/pmlcg'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/pmlcg'
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC/pmlcg'
+make[2]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/SRC'
+Making all in lib
+make[2]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/lib'
+rm -f libsprng.a
+cp ../SRC/libsprng.a ./
+make[2]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/lib'
+Making all in check
+make[2]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check'
+Making all in lfg
+make[3]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg'
+Making all in F77
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg/F77'
+Making all in .
+make[5]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg/F77'
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DHAVE_CONFIG_H -I. -I../../..    -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2 -c -o check_flfg-check_genf.o `test -f 'check_genf.F' || echo './'`check_genf.F
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2   -o check.flfg check_flfg-check_genf.o -L../../../lib -lsprng -lstdc++ -lm -lmpich
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DHAVE_CONFIG_H -I. -I../../..    -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2 -c -o check_sim_flfg-check_genf_simple.o `test -f 'check_genf_simple.F' || echo './'`check_genf_simple.F
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2   -o check_sim.flfg check_sim_flfg-check_genf_simple.o -L../../../lib -lsprng -lstdc++ -lm -lmpich
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DHAVE_CONFIG_H -I. -I../../..    -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2 -c -o time_flfg-timingf.o `test -f 'timingf.F' || echo './'`timingf.F
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpif90 -DPOINTER_SIZE=8 -DLONG64=long -DINTEGER_STAR_8 -I../../../SRC -g -O2   -o time.flfg time_flfg-timingf.o -L../../../lib -lsprng -lstdc++ -lm -lmpich
+rm -f ./checklfg
+chmod u+x ../../../check/insertlib
+chmod u+x ./checklfg
+rm -f ./timelfg
+chmod u+x ./timelfg
+make[5]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg/F77'
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg/F77'
+Making all in .
+make[4]: Entering directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg'
+/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mpich-5.0.1-noc3wo4lxjzqkbol3pnyrs2qj3mhbgov/bin/mpicxx -DHAVE_CONFIG_H -I. -I../..    -I../../SRC -g -O2 -Wno-deprecated -DLONG64=long -MT check_clfg-check_gen.o -MD -MP -MF .deps/check_clfg-check_gen.Tpo -c -o check_clfg-check_gen.o `test -f 'check_gen.cpp' || echo './'`check_gen.cpp
+check_gen.cpp: In function 'int check_gen()':
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:91:5: note: in expansion of macro 'report'
+   91 |     report("PASSED: Integer generator passed the reproducibility test\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+       91 |     report("PASSED: Integer generator passed the reproducibility test\n");
+          |     ^~~~~~
+In file included from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/stl_pair.h:62,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/stl_algobase.h:63,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/string:55,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/locale_classes.h:43,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/ios_base.h:43,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/ios:46,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/ostream.h:43,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/ostream:42,
+                 from /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/iostream:43,
+                 from check_gen.cpp:7:
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:111:5: note: in expansion of macro 'report'
+  111 |     report("PASSED: Float generator passed the reproducibility test\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      111 |     report("PASSED: Float generator passed the reproducibility test\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:133:5: note: in expansion of macro 'report'
+  133 |     report("PASSED: Double generator spawns correctly\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      133 |     report("PASSED: Double generator spawns correctly\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:170:5: note: in expansion of macro 'report'
+  170 |     report("PASSED: Generator spawns correctly\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      170 |     report("PASSED: Generator spawns correctly\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:208:5: note: in expansion of macro 'report'
+  208 |     report("PASSED: Generator packs and unpacks stream correctly\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      208 |     report("PASSED: Generator packs and unpacks stream correctly\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:222:5: note: in expansion of macro 'report'
+  222 |     report("PASSED: Generator packs and unpacks spawning information correctly\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      222 |     report("PASSED: Generator packs and unpacks spawning information correctly\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:229:3: note: in expansion of macro 'report'
+  229 |   report("Checking free_sprng for integer generator ...\n");
+      |   ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      229 |   report("Checking free_sprng for integer generator ...\n");
+          |   ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:255:3: note: in expansion of macro 'report'
+  255 |   report("\n... Completed checking generator \n\n");
+      |   ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      255 |   report("\n... Completed checking generator \n\n");
+          |   ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp: In function 'int check_errors()':
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:298:5: note: in expansion of macro 'report'
+  298 |     report("PASSED: Generator produces expected stream when ngens is 0 during initialization.\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      298 |     report("PASSED: Generator produces expected stream when ngens is 0 during initialization.\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:308:5: note: in expansion of macro 'report'
+  308 |     report("PASSED: Generator produces the correct number of streams when ngens is 0 during initialization.\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      308 |     report("PASSED: Generator produces the correct number of streams when ngens is 0 during initialization.\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:343:5: note: in expansion of macro 'report'
+  343 |     report("PASSED: Generator returns NULL when gennum is incorrect during initialization.\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      343 |     report("PASSED: Generator returns NULL when gennum is incorrect during initialization.\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:376:3: note: in expansion of macro 'report'
+  376 |   report("Checking spawn with incorrect nspawned\n");
+      |   ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      376 |   report("Checking spawn with incorrect nspawned\n");
+          |   ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:402:5: note: in expansion of macro 'report'
+  402 |     report("PASSED: Generator spawns correctly when nspawned was 0.\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      402 |     report("PASSED: Generator spawns correctly when nspawned was 0.\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:421:5: note: in expansion of macro 'report'
+  421 |     report("PASSED: Generator detected invalid string while unpacking\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      421 |     report("PASSED: Generator detected invalid string while unpacking\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp: In function 'int main(int, char**)':
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:467:3: note: in expansion of macro 'report'
+  467 |   report("Checking make_sprng_seed ...  ");
+      |   ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      467 |   report("Checking make_sprng_seed ...  ");
+          |   ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+check_gen.cpp:20:16: error: reference to 'ignore' is ambiguous
+   20 | #define report ignore
+      |                ^~~~~~
+check_gen.cpp:484:5: note: in expansion of macro 'report'
+  484 |     report("  ... Checked make_sprng_seed\n");
+      |     ^~~~~~
+  • there are 2 candidates
+  • in expansion of macro 'report'
+      484 |     report("  ... Checked make_sprng_seed\n");
+          |     ^~~~~~
+    • candidate 1: 'constexpr const std::_Swallow_assign std::ignore'
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gcc-16.2.0-qlp4wxgtwmrs3x4dq4kdlgxf52uqvvfs/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../include/c++/16.2.0/bits/utility.h:666:47:
+        666 |   _GLIBCXX17_INLINE constexpr _Swallow_assign ignore{};
+            |                                               ^~~~~~
+    • candidate 2: 'void ignore(const char*, ...)'
+      check_gen.cpp:32:6:
+         32 | void ignore(const char *s, ...)
+            |      ^~~~~~
+make[4]: *** [Makefile:545: check_clfg-check_gen.o] Error 1
+make[4]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg'
+make[3]: *** [Makefile:593: all-recursive] Error 1
+make[3]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check/lfg'
+make[2]: *** [Makefile:440: all-recursive] Error 1
+make[2]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src/check'
+make[1]: *** [Makefile:390: all-recursive] Error 1
+make[1]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot/spack-src'
+make: *** [Makefile:331: all] Error 2
+Command exited with status 2:
+    /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make V=1
