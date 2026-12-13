@@ -1,0 +1,127 @@
+Sat Dec 12 22:28:33 MST 2026
+isotope
+
+Staged test: lcg/check.flcg
+7447ef7dc3c5df7d9a83e7a260e77b89a868854c8178e59bb1fd7b58372911af  /tmp/dantopa/spack-stage/spack-stage-sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/spack-src/check/lcg/F77/check.flcg
+ Expect SPRNG WARNING: ngens <= 0.
+WARNING from init_rng: Total_gen <= 0. Default value of 1 used for total_gen
+ Expect SPRNG ERROR: gennum not in range.
+ERROR from init_rng: gennum out of range. 
+ Expect SPRNG ERROR: gennum not in range.
+ERROR from init_rng: gennum out of range. 
+ Expect SPRNG WARNING: Invalid parameter
+WARNING from init_rng: multiplier not valid. Using Default param
+ Expect SPRNG WARNING: nspawned <= 0.
+WARNING from spawn_rng: nspawned <= 0. Default value of 1 used for nspawned
+ERROR: Unpacked ' 808464432 ' instead of ' 1 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+
+Installed test: check.flcg against lcg
+608180ff64c50b87fb035abcebfb3db4d98b0e7496713084ba58945918cb1771  /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/bin/check.flcg
+ ERROR: Integer generator produces incorrect stream.
+ FAILED: Float generator produces incorrect stream.
+ FAILED: Double generator produces incorrect stream.
+ FAILED: Generator incorrect after spawning.
+ Probably an error in spawning the generators.
+ FAILED: Incorrect after packing and unpacking.
+ FAILED: Generator incorrect stream after pack/unpack.
+ Expect SPRNG WARNING: ngens <= 0.
+WARNING - lcg64 init_rng: Total_gen <= 0. Default value of 1 used for total_gen
+ FAILED: Generator does not produce expected stream
+     ... when ngens = 0.
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum -1 out of range [0,1).
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum 2 out of range [0,1).
+ Expect SPRNG WARNING: Invalid parameter
+WARNING - lcg64 init_rng: parameter not valid. Using Default parameter.
+ Expect SPRNG WARNING: nspawned <= 0.
+WARNING - spawn_rng: nspawned <= 0. Default value of 1 used for nspawned
+ FAILED: Incorrect when nspawned = 0.
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+   
+ Result:  FAILED
+   
+Exit status: 0
+
+Staged test: lcg/check_sim.flcg
+22f0935b1639fa7d6cd22598c7a10bf73f20596948edcceae233faf1c3bf287d  /tmp/dantopa/spack-stage/spack-stage-sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/spack-src/check/lcg/F77/check_sim.flcg
+  Expect SPRNG ERROR: packed string invalid.
+ERROR: Unpacked ' 808464432 ' instead of ' 1 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+
+Installed test: check_sim.flcg against lcg
+c820b31b4a530cfbdd2149c723fb125c5bfce88ee7680bd5d043f9ffc5622bdc  /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/bin/check_sim.flcg
+ ERROR: Integer generator incorrect.
+ ERROR: Float generator incorrect.
+ ERROR: Double generator incorrect stream.
+ ERROR: Incorrect stream produced after pack/unpack.
+  Expect SPRNG ERROR: packed string invalid.
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+ FAILED: Original stream not maintained 
+     ... when unpacked stream is invalid.
+   
+ Result:  FAILED
+   
+Exit status: 0
+
+Staged test: lcg64/check.flcg
+8aa99448cf69a2951d9be18aaaf59b05c6a8dbf1d5d50e1f645d3798b6a4dbb4  /tmp/dantopa/spack-stage/spack-stage-sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/spack-src/check/lcg64/F77/check.flcg
+ Expect SPRNG WARNING: ngens <= 0.
+WARNING - lcg64 init_rng: Total_gen <= 0. Default value of 1 used for total_gen
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum -1 out of range [0,1).
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum 2 out of range [0,1).
+ Expect SPRNG WARNING: Invalid parameter
+WARNING - lcg64 init_rng: parameter not valid. Using Default parameter.
+ Expect SPRNG WARNING: nspawned <= 0.
+WARNING - spawn_rng: nspawned <= 0. Default value of 1 used for nspawned
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+
+Installed test: check.flcg against lcg64
+608180ff64c50b87fb035abcebfb3db4d98b0e7496713084ba58945918cb1771  /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/bin/check.flcg
+ Expect SPRNG WARNING: ngens <= 0.
+WARNING - lcg64 init_rng: Total_gen <= 0. Default value of 1 used for total_gen
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum -1 out of range [0,1).
+ Expect SPRNG ERROR: gennum not in range.
+ERROR - lcg64 init_rng: gennum 2 out of range [0,1).
+ Expect SPRNG WARNING: Invalid parameter
+WARNING - lcg64 init_rng: parameter not valid. Using Default parameter.
+ Expect SPRNG WARNING: nspawned <= 0.
+WARNING - spawn_rng: nspawned <= 0. Default value of 1 used for nspawned
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+
+Staged test: lcg64/check_sim.flcg
+e6287ca1aa80900e4129e31fe005c1b624b365a92a53a1a40c1c8a79d9ce3f6f  /tmp/dantopa/spack-stage/spack-stage-sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/spack-src/check/lcg64/F77/check_sim.flcg
+  Expect SPRNG ERROR: packed string invalid.
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+
+Installed test: check_sim.flcg against lcg64
+c820b31b4a530cfbdd2149c723fb125c5bfce88ee7680bd5d043f9ffc5622bdc  /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus/bin/check_sim.flcg
+  Expect SPRNG ERROR: packed string invalid.
+ERROR: Unpacked ' 808464432 ' instead of ' 2 '
+   
+ Result:  PASSED
+   
+Exit status: 0
+Sat Dec 12 22:28:33 MST 2026
