@@ -184,3 +184,32 @@ Evidence:
 Independent Spack installation and numerical validation remain
 pending. Scotch discovery and MPI launcher diagnostics also
 remain unresolved.
+
+## Successful complete Intel PETSc installation
+
+Date: 2026-12-13
+Host: isotone
+
+Both compiler workarounds have now been validated through
+independent Spack source builds and installations.
+
+| Package | Installed hash | Build/install time |
+|---|---|---:|
+| SLATE 2025.05.28 | dcqvers | 3m17s |
+| STRUMPACK 8.1.0 | gfblkue | 1m26s |
+| PETSc 3.26.1 | 756a4lg | 2m53s |
+
+STRUMPACK patch hash: 2f66395.
+
+The complete PETSc dependency chain installed successfully
+with Intel oneAPI 2026.2.0, Intel MPI 2021.19.0,
+and Intel MKL 2026.2.0.
+
+Installation exit status: 0.
+
+Evidence:
+- [Final concretization](petsc-intel-patched-02-spec.txt)
+- [Successful installation](petsc-intel-patched-02-install.txt)
+
+Build and installation compatibility established.
+Numerical correctness and parallel runtime validation remain pending.
