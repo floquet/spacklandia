@@ -213,3 +213,26 @@ Evidence:
 
 Build and installation compatibility established.
 Numerical correctness and parallel runtime validation remain pending.
+
+## Target architecture experiment
+
+Host: isotone
+Compiler: Intel oneAPI 2026.2.0
+Translation unit: src/gesv_rbt.cc
+
+| Target CPU argument | Optimization | Exit status |
+|---|---|---:|
+| skylake | -O3 | 139 |
+| ivybridge | -O3 | 139 |
+
+Changing only the explicit target CPU argument did not
+eliminate the compiler crash. Other target-specific flags
+were retained.
+
+The successful build on isotope remains unexplained.
+
+There is insufficient evidence to restrict the workarounds
+by target architecture. Retain the existing package-version
+and compiler-version restrictions.
+
+Further architecture investigations are deferred.
