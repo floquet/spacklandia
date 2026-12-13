@@ -1,0 +1,151 @@
+dantopa@isotone:~/spacktivity/spack-isotone$ spack install --keep-stage petsc@3.26.1 \
+    +cgns +fftw +fortran +fortran-bindings +hdf5 \
+    +hpddm +hwloc +hypre +libyaml +metis +mpi \
+    +mumps +openmp +ptscotch +scalapack +strumpack \
+    +suite-sparse +superlu +superlu-dist \
+    %intel-oneapi-compilers@2026.2.0 \
+    ^intel-oneapi-mpi \
+    ^[virtuals=blas,lapack,scalapack] intel-oneapi-mkl+cluster threads=openmp %intel-oneapi-compilers@2026.2.0 \
+    2>&1 | tee /tmp/petsc-intel-install.txt
+[ ] nteitjd intel-oneapi-runtime@2026.2.0 staging (1s)
+[ ] nteitjd intel-oneapi-runtime@2026.2.0 install (1s)
+[+] nteitjd intel-oneapi-runtime@2026.2.0 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-runtime-2026.2.0-nteitjdj4piub7amdm5jpccprcwphmiu (1s)
+[ ] lpgf5pl fftw@3.3.11 staging (0s)
+[ ] d5lbmzp intel-oneapi-mkl@2026.2.0 staging (0s)
+[ ] kwkpn5e scotch@7.0.18 staging (0s)
+[ ] 7ssob5v hdf5@1.14.6 staging (0s)
+[ ] ozizqmr parmetis@4.0.3 staging (0s)
+[ ] kwkpn5e scotch@7.0.18 cmake (0s)
+[ ] lpgf5pl fftw@3.3.11 autoreconf (0s)
+[ ] lpgf5pl fftw@3.3.11 configure (0s)
+[ ] ozizqmr parmetis@4.0.3 cmake (0s)
+[ ] 7ssob5v hdf5@1.14.6 cmake (1s)
+[ ] ozizqmr parmetis@4.0.3 build (1s)
+[ ] kwkpn5e scotch@7.0.18 build (4s)
+[ ] ozizqmr parmetis@4.0.3 install (4s)
+[+] ozizqmr parmetis@4.0.3 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/parmetis-4.0.3-ozizqmrdjitchs4ptpvuspvenkm3bzyy (5s)
+[ ] 7ssob5v hdf5@1.14.6 build (14s)
+[ ] d5lbmzp intel-oneapi-mkl@2026.2.0 install (34s)
+[ ] 7ssob5v hdf5@1.14.6 install (1m02s)
+[+] 7ssob5v hdf5@1.14.6 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/hdf5-1.14.6-7ssob5v5kknoj5d7lanup4qjduvlmxco (1m03s)
+[ ] sa3sdlv cgns@4.5.0 staging (1s)
+[ ] sa3sdlv cgns@4.5.0 cmake (1s)
+[ ] sa3sdlv cgns@4.5.0 build (3s)
+[ ] lpgf5pl fftw@3.3.11 build (1m24s)
+[ ] kwkpn5e scotch@7.0.18 install (1m30s)
+[+] kwkpn5e scotch@7.0.18 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/scotch-7.0.18-kwkpn5ewsbflhyt6ojwmrzbrfdmrfw5k (1m31s)
+[ ] sa3sdlv cgns@4.5.0 install (45s)
+[+] sa3sdlv cgns@4.5.0 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/cgns-4.5.0-sa3sdlvwctwqflp7ih3qvq2wemk2z4oq (45s)
+[+] d5lbmzp intel-oneapi-mkl@2026.2.0 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye (2m02s)
+[ ] t3okziw suite-sparse@7.14.1 staging (1s)
+[ ] ssvs75o arpack-ng@3.9.1 staging (1s)
+[ ] wm2xkpb superlu@7.0.1 staging (1s)
+[ ] ssvs75o arpack-ng@3.9.1 cmake (1s)
+[ ] 2dir5q5 mumps@5.9.2 staging (1s)
+[ ] 2dir5q5 mumps@5.9.2 install (1s)
+[ ] wm2xkpb superlu@7.0.1 cmake (2s)
+[ ] 4kpxhhq superlu-dist@9.2.1 staging (1s)
+[ ] 4kpxhhq superlu-dist@9.2.1 cmake (1s)
+[ ] wr2qpko blaspp@2025.05.28 staging (1s)
+[ ] mi7lwrv hypre@3.2.1 staging (1s)
+[ ] wr2qpko blaspp@2025.05.28 cmake (2s)
+[ ] mi7lwrv hypre@3.2.1 cmake (1s)
+[ ] wm2xkpb superlu@7.0.1 build (4s)
+[ ] ssvs75o arpack-ng@3.9.1 build (6s)
+[ ] t3okziw suite-sparse@7.14.1 install (8s)
+[ ] mi7lwrv hypre@3.2.1 build (5s)
+[ ] 4kpxhhq superlu-dist@9.2.1 build (11s)
+[ ] wr2qpko blaspp@2025.05.28 build (13s)
+[ ] wm2xkpb superlu@7.0.1 install (1m38s)
+[+] wm2xkpb superlu@7.0.1 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/superlu-7.0.1-wm2xkpbsx72yqbgk2vqbzmhgxlk64tbw (1m40s)
+[ ] wr2qpko blaspp@2025.05.28 install (1m55s)
+[+] wr2qpko blaspp@2025.05.28 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/blaspp-2025.05.28-wr2qpko52rww4vb7txy4t4zdheu6gqrt (1m55s)
+[ ] saut7tb lapackpp@2025.05.28 staging (1s)
+[ ] saut7tb lapackpp@2025.05.28 cmake (2s)
+[ ] saut7tb lapackpp@2025.05.28 build (9s)
+[ ] ssvs75o arpack-ng@3.9.1 install (2m21s)
+[+] ssvs75o arpack-ng@3.9.1 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/arpack-ng-3.9.1-ssvs75ojodaojhxqkehvouow3euqfy2j (2m26s)
+[ ] qkw2oln butterflypack@4.1.0 staging (2s)
+[ ] qkw2oln butterflypack@4.1.0 cmake (13s)
+[+] t3okziw suite-sparse@7.14.1 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/suite-sparse-7.14.1-t3okziwpdptwsco5f6sj3cz2bhozorhf (3m06s)
+[ ] qkw2oln butterflypack@4.1.0 build (46s)
+[ ] 4kpxhhq superlu-dist@9.2.1 install (3m36s)
+[+] 4kpxhhq superlu-dist@9.2.1 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/superlu-dist-9.2.1-4kpxhhqflqvbki7bhn4qzk5fjxtdxlip (3m39s)
+[ ] mi7lwrv hypre@3.2.1 install (5m28s)
+[+] mi7lwrv hypre@3.2.1 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/hypre-3.2.1-mi7lwrvaaalbg6v54q5cqvvjkrggnk3u (5m30s)
+[+] 2dir5q5 mumps@5.9.2 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/mumps-5.9.2-2dir5q5votfoubetwvviin5ka4wxjtmb (6m52s)
+[ ] saut7tb lapackpp@2025.05.28 install (5m12s)
+[+] saut7tb lapackpp@2025.05.28 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/lapackpp-2025.05.28-saut7tby2ifuy4rq5skqtn6cxjc27rjf (5m14s)
+[ ] vtw5wwj slate@2025.05.28 staging (0s)
+[ ] vtw5wwj slate@2025.05.28 cmake (1s)
+[ ] vtw5wwj slate@2025.05.28 build (6s)
+[x] vtw5wwj slate@2025.05.28 failed: /home/dantopa/spacktivity/stage/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7-rbmqq4os.log (2m05s)
+[ ] qkw2oln butterflypack@4.1.0 install (8m46s)
+[+] qkw2oln butterflypack@4.1.0 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/butterflypack-4.1.0-qkw2olncl2vnbigr3iekstz2xiuqvmb4 (8m47s)
+[ ] lpgf5pl fftw@3.3.11 install (14m10s)
+[+] lpgf5pl fftw@3.3.11 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/fftw-3.3.11-lpgf5plait6vodhwnj765kii6p6vp2qq (14m16s)
+-- lines 40 to 52 --
+  ---------------------------------------- GPU support
+  -- No CUDA support: gpu_backend = none
+  
+  -- No HIP/ROCm support: gpu_backend = none
+  -- Configuring done (4.7s)
+  -- Generating done (0.1s)
+> CMake Warning:
+    Manually-specified variables were not used by the project:
+  
+      CMAKE_POLICY_DEFAULT_CMP0090
+      SCALAPACK_LIBRARIES
+  
+  
+-- lines 181 to 193 --
+  #37 0x00005958e868fffc clang_main(int, char**, llvm::ToolContext const&) (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang+++0x44e3ffc)
+  #38 0x00005958e868ea0f main (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang+++0x44e2a0f)
+  #39 0x00007796a762a601 __libc_start_call_main ./csu/../sysdeps/nptl/libc_start_call_main.h:83:3
+  #40 0x00007796a762a718 call_init ./csu/../csu/libc-start.c:128:20
+  #41 0x00007796a762a718 __libc_start_main ./csu/../csu/libc-start.c:347:5
+  #42 0x00005958e8ce783e _start /export/project/tools-build/toolchain-cross/src/glibc/csu/../sysdeps/x86_64/start.S:122:0
+> icpx: error: clang frontend command failed due to signal (use -v to see invocation)
+  Intel(R) oneAPI DPC++/C++ Compiler 2026.2.0 (2026.2.0.20261001)
+  Target: x86_64-unknown-linux-gnu
+  Thread model: posix
+  InstalledDir: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler
+  Configuration file: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../icpx.cfg
+  [ 17%] Building CXX object CMakeFiles/slate.dir/src/getrs.cc.o
+-- lines 198 to 214 --
+  PLEASE ATTACH THE FOLLOWING CRASH REPRODUCER FILES TO THE BUG REPORT:
+  icpx: note: diagnostic msg: /tmp/icpx-5291c9d51b/gesv_rbt-c1262e.cpp
+  icpx: note: diagnostic msg: /tmp/icpx-5291c9d51b/gesv_rbt-c1262e.sh
+  icpx: note: diagnostic msg:
+  
+  ********************
+> icpx: error #10105: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang++: core dumped
+> icpx: warning #10102: unknown signal(-1233308880)
+> icpx: error #10106: Fatal error in /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang++, terminated by unknown
+> make[2]: *** [CMakeFiles/slate.dir/build.make:488: CMakeFiles/slate.dir/src/gesv_rbt.cc.o] Error 1
+  make[2]: *** Waiting for unfinished jobs....
+  make[2]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7/spack-build-vtw5wwj'
+> make[1]: *** [CMakeFiles/Makefile2:97: CMakeFiles/slate.dir/all] Error 2
+  make[1]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7/spack-build-vtw5wwj'
+> make: *** [Makefile:139: all] Error 2
+  Command exited with status 2:
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make
+==> Error: The following packages failed to install:
+slate@2025.05.28/vtw5wwji2jgr7uzdu6uhd5akgqjan4n7: /home/dantopa/spacktivity/stage/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7-rbmqq4os.log
+dantopa@isotone:~/spacktivity/spack-isotone$ pRepo="$HOME/repos-$(hostname)/github/spacklandia"
+pRecord="$pRepo/experiments/petsc-intel/isotone"
+mkdir -p "$pRecord"
+
+cp -v /tmp/petsc-intel-{final-spec,install}.txt "$pRecord/"
+cp -av /tmp/icpx-5291c9d51b "$pRecord/"
+
+cp -v "$HOME/spacktivity/stage/"spack-stage-slate-2025.05.28-vtw5wwj*.log "$pRecord/"
+'/tmp/petsc-intel-final-spec.txt' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/petsc-intel-final-spec.txt'
+'/tmp/petsc-intel-install.txt' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/petsc-intel-install.txt'
+'/tmp/icpx-5291c9d51b' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/icpx-5291c9d51b'
+'/tmp/icpx-5291c9d51b/gesv_rbt-c1262e.cpp' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/icpx-5291c9d51b/gesv_rbt-c1262e.cpp'
+'/tmp/icpx-5291c9d51b/gesv_rbt-c1262e.sh' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/icpx-5291c9d51b/gesv_rbt-c1262e.sh'
+'/home/dantopa/spacktivity/stage/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7-rbmqq4os.log' -> '/home/dantopa/repos-isotone/github/spacklandia/experiments/petsc-intel/isotone/spack-stage-slate-2025.05.28-vtw5wwji2jgr7uzdu6uhd5akgqjan4n7-rbmqq4os.log'
+dantopa@isotone:~/spacktivity/spack-isotone$ 
+
+
