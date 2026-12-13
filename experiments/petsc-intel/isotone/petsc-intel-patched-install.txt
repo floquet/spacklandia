@@ -1,0 +1,72 @@
+[ ] dcqvers slate@2025.05.28 staging (1s)
+[ ] dcqvers slate@2025.05.28 cmake (1s)
+[ ] dcqvers slate@2025.05.28 build (3s)
+[ ] dcqvers slate@2025.05.28 install (3m17s)
+[+] dcqvers slate@2025.05.28 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/slate-2025.05.28-dcqversiyvkub5uucw6eb5vsp724jo47 (3m17s)
+[ ] qrarney strumpack@8.1.0 staging (1s)
+[ ] qrarney strumpack@8.1.0 cmake (1s)
+[ ] qrarney strumpack@8.1.0 build (8s)
+[x] qrarney strumpack@8.1.0 failed: /home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj-4ky0d1mz.log (1m25s)
+-- lines 72 to 84 --
+  -- Using BLAS from TPL_BLAS_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+  -- Using LAPACK from TPL_LAPACK_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+  -- Performing Test STRUMPACK_USE_GETOPT
+  -- Performing Test STRUMPACK_USE_GETOPT - Success
+  -- Using ScaLAPACK from TPL_SCALAPACK_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+  -- Found METIS: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/metis-5.1.0-ll5hjke36m5fhdriwiewij354ihxokfa/lib/libmetis.so (found version "5.1.0")
+> CMake Warning at CMakeLists.txt:448 (find_package):
+    By not providing "FindSCOTCH.cmake" in CMAKE_MODULE_PATH this project has
+    asked CMake to find a package configuration file provided by "SCOTCH", but
+    CMake did not find one.
+  
+    Could not find a package configuration file provided by "SCOTCH" with any
+    of the following names:
+-- lines 102 to 115 --
+  -- Performing Test ATOMIC_INT64_IS_BUILTIN
+  -- Performing Test ATOMIC_INT64_IS_BUILTIN - Success
+  -- Performing Test COMPILER_SUPPORTS_NOOVERLOAD_WARNING
+  -- Performing Test COMPILER_SUPPORTS_NOOVERLOAD_WARNING - Success
+  [mpiexec@isotone] match_arg (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:82): unrecognized argument oversubscribe
+  [mpiexec@isotone] HYD_arg_parse_array (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:106): argument matching returned error
+> [mpiexec@isotone] mpiexec_get_parameters (../../../../../src/pm/i_hydra/mpiexec/mpiexec_params.c:1219): error parsing input array
+> [mpiexec@isotone] main (../../../../../src/pm/i_hydra/mpiexec/mpiexec.c:1747): error parsing parameters
+  -- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE)
+  -- Configuring done (6.5s)
+  -- Generating done (0.3s)
+  -- Build files have been written to: /home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj/spack-build-qrarney
+  ==> strumpack: Executing phase: 'build'
+  ==> [2026-12-13-10:23:08.767282] /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make
+-- lines 383 to 395 --
+  #39 0x000063997dbcfffc clang_main(int, char**, llvm::ToolContext const&) (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang+++0x44e3ffc)
+  #40 0x000063997dbcea0f main (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang+++0x44e2a0f)
+  #41 0x000075a0a0c2a601 __libc_start_call_main ./csu/../sysdeps/nptl/libc_start_call_main.h:83:3
+  #42 0x000075a0a0c2a718 call_init ./csu/../csu/libc-start.c:128:20
+  #43 0x000075a0a0c2a718 __libc_start_main ./csu/../csu/libc-start.c:347:5
+  #44 0x000063997e22783e _start /export/project/tools-build/toolchain-cross/src/glibc/csu/../sysdeps/x86_64/start.S:122:0
+> icpx: error: clang frontend command failed due to signal (use -v to see invocation)
+  Intel(R) oneAPI DPC++/C++ Compiler 2026.2.0 (2026.2.0.20261001)
+  Target: x86_64-unknown-linux-gnu
+  Thread model: posix
+  InstalledDir: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler
+  Configuration file: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../icpx.cfg
+  icpx: note: diagnostic msg:
+-- lines 398 to 414 --
+  PLEASE ATTACH THE FOLLOWING CRASH REPRODUCER FILES TO THE BUG REPORT:
+  icpx: note: diagnostic msg: /tmp/icpx-cdb590f17d/BLRMatrixMPI-1f0c49.cpp
+  icpx: note: diagnostic msg: /tmp/icpx-cdb590f17d/BLRMatrixMPI-1f0c49.sh
+  icpx: note: diagnostic msg:
+  
+  ********************
+> icpx: error #10105: /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang++: core dumped
+> icpx: warning #10102: unknown signal(-303733968)
+> icpx: error #10106: Fatal error in /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/clang++, terminated by unknown
+> make[2]: *** [CMakeFiles/strumpack.dir/build.make:1289: CMakeFiles/strumpack.dir/src/BLR/BLRMatrixMPI.cpp.o] Error 1
+  make[2]: *** Waiting for unfinished jobs....
+  make[2]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj/spack-build-qrarney'
+> make[1]: *** [CMakeFiles/Makefile2:697: CMakeFiles/strumpack.dir/all] Error 2
+  make[1]: Leaving directory '/home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj/spack-build-qrarney'
+> make: *** [Makefile:149: all] Error 2
+  Command exited with status 2:
+      /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/gmake-4.4.1-mkyma5432d3gsulsfbayigyxf2ftrhen/bin/make
+==> Error: The following packages failed to install:
+strumpack@8.1.0/qrarney6oqajhmj2cecrgmzb7yvpvjkj: /home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj-4ky0d1mz.log

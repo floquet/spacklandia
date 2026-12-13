@@ -1,0 +1,37 @@
+-- Found OpenMP_C: -fiopenmp (found version "5.1")
+-- Found OpenMP_CXX: -fiopenmp (found version "5.1")
+-- Found OpenMP_Fortran: -fiopenmp (found version "5.2")
+-- Support for OpenMP task depend/priority: TRUE
+-- Support for OpenMP taskloop: TRUE
+-- Using BLAS from TPL_BLAS_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+-- Using LAPACK from TPL_LAPACK_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+-- Using ScaLAPACK from TPL_SCALAPACK_LIBRARIES (/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_scalapack_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_cdft_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_intel_thread.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_core.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mkl-2026.2.0-d5lbmzpqbinyq2aotgbfesjfy4r4lhye/mkl/2026.2/lib/libmkl_blacs_intelmpi_lp64.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpicxx.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/libmpifort.so;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-mpi-2021.19.0-rj4o5d2zyw7xpnopgvnrxx2obijppuzq/mpi/2021.19/lib/release/libmpi.so;dl;rt;pthread;/home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/intel-oneapi-compilers-2026.2.0-ie6sfu72jmlf3pb5rbugschnmb5hi76v/compiler/2026.2/bin/compiler/../../lib/libiomp5.so;m)
+CMake Warning at CMakeLists.txt:448 (find_package):
+  By not providing "FindSCOTCH.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "SCOTCH", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "SCOTCH" with any
+  of the following names:
+
+    SCOTCHConfig.cmake
+    scotch-config.cmake
+
+  Add the installation prefix of "SCOTCH" to CMAKE_PREFIX_PATH or set
+  "SCOTCH_DIR" to a directory containing one of the above files.  If "SCOTCH"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Found OpenMP_C: -fiopenmp (found version "5.1")
+-- Found OpenMP_CXX: -fiopenmp (found version "5.1")
+-- Found OpenMP_Fortran: -fiopenmp (found version "5.2")
+-- Found SLATE
+[mpiexec@isotone] match_arg (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:82): unrecognized argument oversubscribe
+[mpiexec@isotone] HYD_arg_parse_array (../../../../../src/pm/i_hydra/libhydra/arg/hydra_arg.c:106): argument matching returned error
+[mpiexec@isotone] mpiexec_get_parameters (../../../../../src/pm/i_hydra/mpiexec/mpiexec_params.c:1219): error parsing input array
+[mpiexec@isotone] main (../../../../../src/pm/i_hydra/mpiexec/mpiexec.c:1747): error parsing parameters
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Configuring done (2.5s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/dantopa/spacktivity/stage/spack-stage-strumpack-8.1.0-qrarney6oqajhmj2cecrgmzb7yvpvjkj/spack-build-qrarney

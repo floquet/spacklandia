@@ -120,3 +120,67 @@ All three shared libraries compiled and linked successfully:
 The successful incremental build establishes compilation and linking
 feasibility. A clean Spack build, installation, numerical validation,
 and downstream STRUMPACK and PETSc builds remain outstanding.
+
+## Independent SLATE installation
+
+The patched SLATE recipe successfully completed a clean Spack
+source build and installation in 3m17s.
+
+- Original SLATE hash: vtw5wwj
+- Patched SLATE hash: dcqvers
+- Patch hash: f0f49b3
+
+Evidence:
+- [Patched concretization](petsc-intel-patched-spec.txt)
+- [Installation log](petsc-intel-patched-install.txt)
+
+## STRUMPACK 8.1.0 compiler failure
+
+The subsequent STRUMPACK build encountered another Intel oneAPI
+2026.2.0 compiler crash in src/BLR/BLRMatrixMPI.cpp.
+
+Unlike SLATE, this failure occurred during IR optimization,
+specifically the correlated-propagation pass.
+
+The stack trace identifies:
+
+- llvm::AttributeList::getAttributeAtIndex()
+- llvm::Argument::getRange()
+- llvm::LazyValueInfoImpl
+
+### Optimization dependence
+
+| Optimization | Exit status |
+|---|---:|
+| -O3 | 139 |
+| -O2 | 139 |
+| -O1 | 139 |
+| -O0 | 0 |
+
+Only the explicit optimization level in the compiler-generated
+reproducer was changed.
+
+### Surgical workaround
+
+Apply -O0 exclusively to src/BLR/BLRMatrixMPI.cpp when
+the C++ compiler is IntelLLVM 2026.2.0.
+
+| Compilation flags | Translation units |
+|---|---:|
+| -O3 | 139 |
+| -O3 -O0 | 1 |
+| Total | 140 |
+
+The workaround affects 0.71% of the translation units.
+
+The resumed build completed successfully with exit status 0,
+including the MPI test executables.
+
+Evidence:
+- [CMake reconfiguration](strumpack-cmake-reconfigure.log)
+- [Successful build](strumpack-workaround-build.log)
+- [Candidate patch](strumpack-oneapi-2026.2.0.patch)
+
+Independent Spack installation and numerical validation remain
+pending. Scotch discovery and MPI launcher diagnostics also
+remain unresolved.
