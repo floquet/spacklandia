@@ -1,0 +1,23 @@
+Sat Dec 12 21:55:16 MST 2026
+isotope
+Linux isotope 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux
+1.3.0.dev0 (1e5dbf21fefede4a83b3d990a0639bd0e62bb23d)
+
+Package directory: /home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin/packages/sprng
+2bfca204c0cc9a4a9ca9ec3f45da58acb750f0ea
+ M ../opencoarrays/package.py
+-- linux-ubuntu26.04-ivybridge / %c,cxx=gcc@16.0.1 --------------
+6ovjgcj gcc@13.5.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' patches=8b79314
+3u22mfl gcc@14.4.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' patches=8b79314
+pzhypx5 gcc@15.3.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+qhdgdwg gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+
+-- linux-ubuntu26.04-x86_64 / no compilers ----------------------
+ddalc2f gcc@15.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+ig45adz gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+-- linux-ubuntu26.04-ivybridge / %c,cxx,fortran=gcc@15.2.0 ------
+ngrzfye mpich@5.0.2~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+
+-- linux-ubuntu26.04-ivybridge / %c,cxx,fortran=gcc@16.0.1 ------
+2g3e27i mpich@5.0.2~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+==> Error: No package matches the query: sprng
