@@ -84,3 +84,39 @@ A complete SLATE build and numerical validation remain pending.
 
 Candidate Spack issue and Intel compiler bug report.
 Neither has been submitted.
+
+## Surgical optimization workaround
+
+Three successive build experiments identified three translation units
+that trigger crashes in the Intel oneAPI 2026.2.0 register allocator.
+
+| Translation unit | Failure location |
+|---|---|
+| src/gesv_rbt.cc | SplitEditor::deleteRematVictims |
+| src/posv_mixed_gmres.cc | SplitEditor::deleteRematVictims |
+| matgen/generate_matrix_ge.cc | InlineSpiller::postOptimization |
+
+The workaround applies -O0 exclusively to these three translation
+units, conditional on IntelLLVM version 2026.2.0.
+
+### Build results
+
+| Experiment | Result |
+|---|---|
+| [One-file workaround](slate-workaround-build.log) | Failure |
+| [Two-file workaround](slate-workaround-02-build.log) | Failure at 99% |
+| [Three-file workaround](slate-workaround-03-build.log) | Success, exit status 0 |
+
+All three shared libraries compiled and linked successfully:
+
+- libslate.so
+- libslate_matgen.so
+- libslate_lapack_api.so
+
+### Candidate patch
+
+[slate-oneapi-2026.2.0.patch](slate-oneapi-2026.2.0.patch)
+
+The successful incremental build establishes compilation and linking
+feasibility. A clean Spack build, installation, numerical validation,
+and downstream STRUMPACK and PETSc builds remain outstanding.
