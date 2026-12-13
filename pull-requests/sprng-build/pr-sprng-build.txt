@@ -1,0 +1,132 @@
+sprng: fix MPI Fortran configuration and modern C++ compatibility
+
+## 1. Objective
+
+Restore SPRNG 5.0 build compatibility with modern GNU compilers and MPI implementations, retaining Fortran support and the original verification programs.
+
+## 2. Initial configuration
+
+Date: 2026-12-12  
+Host: isotone  
+Architecture: linux-skylake  
+SPRNG: 5.0  
+GCC: 16.2.0  
+MPICH: 5.0.1
+
+```bash
+spack install sprng@5.0 +fortran +mpi %gcc@16.2 ^mpich
+```
+
+## 3. Chronology of failures and corrections
+
+### 3.1. Obsolete MPI C++ binding requirement
+
+The package recipe requires the legacy `mpi_cxx` library.
+
+Provisional correction: bypass `mpicxx_check()`.
+
+Status: Requires a permanent correction before submission.
+
+### 3.2. Fortran 77 configuration failure
+
+Diagnostic:
+
+```text
+configure: error: linking to Fortran libraries from C fails
+```
+
+The package recipe assigns `FC` but not `F77`.
+
+Correction: add the following to `configure_args()`:
+
+```python
+configure_args.append("F77={0}".format(self.spec["mpi"].mpifc))
+```
+
+Result: Configuration succeeds.
+
+### 3.3. C++ namespace collision: ignore
+
+Diagnostic:
+
+```text
+error: reference to 'ignore' is ambiguous
+```
+
+SPRNG's local `ignore()` function conflicts with `std::ignore`.
+
+Correction:
+
+```bash
+find "$src/check" -name 'check_gen*.cpp' \
+    -exec sed -i 's/\bignore\b/sprng_ignore/g' {} +
+```
+
+Scope: 12 files, 24 replacements.
+
+Result: Compilation advances to the statistical tests.
+
+### 3.4. C++ namespace collision: identity
+
+Diagnostic:
+
+```text
+error: reference to 'identity' is ambiguous
+```
+
+SPRNG's local `identity()` function conflicts with `std::identity`.
+
+Correction:
+
+```bash
+sed -i 's/\bidentity\b/sprng_identity/g' \
+    "$src/TESTS/collisions.cpp" \
+    "$src/TESTS/mpitests/collisions.cpp"
+```
+
+Scope: 2 files, 6 replacements.
+
+## 4. First successful installation
+
+```bash
+date && spack install --keep-stage --dont-restage \
+    sprng@5.0 +fortran +mpi %gcc@16.2 ^mpich && date
+```
+
+Result:
+
+```text
+Sat Dec 12 21:17:36 MST 2026
+[+] qee346e sprng@5.0 (3m32s)
+Sat Dec 12 21:21:10 MST 2026
+```
+
+Installation successful.
+
+This installation used manually corrected staged sources. It does not yet constitute a reproducible, unattended build.
+
+## 5. Provenance
+
+Pending collection.
+
+## 6. Permanent package corrections
+
+Pending.
+
+## 7. Clean installation
+
+Pending.
+
+## 8. Functional verification
+
+Pending.
+
+## 9. Pull request
+
+Repository: https://github.com/spack/spack-packages
+
+Maintainer: @kayarre
+
+Status: In preparation.
+
+

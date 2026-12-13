@@ -1,0 +1,71 @@
+Sat Dec 12 09:34:27 PM MST 2026
+isotone
+Linux isotone 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+=== Spack version ===
+1.3.0.dev0 (0228c34b9e12811b7774d39fbdb1fcef0c8d749e)
+=== Spack core revision ===
+0228c34b9e12811b7774d39fbdb1fcef0c8d749e
+=== Spack package repository revision ===
+f6ec9110c904807ead765930d95fc15445a06a94
+=== Package repository modifications ===
+ M ../opencoarrays/package.py
+ M package.py
+=== Installed SPRNG specification ===
+-- linux-ubuntu26.04-skylake / %c,cxx,fortran=gcc@16.2.0 --------
+qee346e sprng@5.0+fortran+mpi build_system=autotools
+34s44gy     compiler-wrapper@1.1.0 build_system=generic patches=043f0d5
+qlp4wxg     gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+qzsyhz7         binutils@2.47~debuginfod+gas~gprofng~headers~interwork+ld~libiberty~lto~nls~pgo+plugins build_system=autotools compress_debug_sections=zlib libs:=shared,static
+wumlm4t         compiler-wrapper@1.1.0 build_system=generic
+mvnpzo2         diffutils@3.12 build_system=autotools
+d6wl25m             libiconv@1.18 build_system=autotools libs:=shared,static
+ypkooxc         gawk@5.4.0~nls build_system=autotools
+wnfh5ol             readline@8.3 build_system=autotools patches=21f0a03,72dee13,e273643
+nfczfqn         gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+lbcparb         gcc-runtime@16.0.1 build_system=generic
+pjr55vx         gmp@6.3.0+cxx build_system=autotools libs:=shared,static patches=28a6673
+ia6hb3y             autoconf@2.72 build_system=autotools
+i7dnqmc             automake@1.18.1 build_system=autotools
+qxobt7d             m4@1.4.21+sigsegv build_system=autotools
+gvnb75a                 libsigsegv@2.15 build_system=autotools
+u7evi4l         libtool@2.5.4 build_system=autotools
+syauj64             file@5.46+static build_system=autotools
+twiarvk         mpc@1.4.1 build_system=autotools libs:=shared,static
+ut7pifr         mpfr@4.2.2 build_system=autotools libs:=shared,static
+bu3me62             autoconf-archive@2024.10.16 build_system=autotools
+zbm4yle         perl@5.42.2+cpanm+opcode+open+shared+threads build_system=generic
+cln4oj7             berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc
+xzmtpbi             bzip2@1.0.8~debug~pic+shared build_system=generic
+jjakei6             gdbm@1.26 build_system=autotools
+wlxcvxy             less@692 build_system=autotools
+pf4bowo         texinfo@7.2~xs build_system=autotools
+ealyx2u             gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools
+ia5kd4w                 tar@1.35 build_system=autotools patches=85cb6b4 zip=pigz
+6varkyr                     pigz@2.8 build_system=makefile
+7f54yir             ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches=7a351bc
+k4azvsx         zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools
+w2zh6ld         zstd@1.5.7+programs build_system=makefile compression:=none libs:=shared,static
+mndcset     gcc-runtime@16.2.0 build_system=generic
+ublhg65     glibc@2.43 build_system=autotools
+mkyma54     gmake@4.4.1~guile build_system=generic
+cpibo47         compiler-wrapper@1.1.0 build_system=generic
+ucq2opi         gcc-runtime@16.0.1 build_system=generic
+noc3wo4     mpich@5.0.1~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+jplcnbx         findutils@4.10.0 build_system=autotools patches=440b954
+lyueru7         hwloc@2.13.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static patches=b4db98b
+d2vsuzh         libfabric@2.6.0~asan~cuda~debug~kdreg~level_zero~lsan~rocm~tsan~ubsan~uring build_system=autotools fabrics:=sockets,tcp,udp
+i24adbm         libpciaccess@0.17 build_system=autotools
+yptprvc             util-macros@1.20.2 build_system=autotools
+xxvyu2y         libxml2@2.15.3+pic~python+shared build_system=autotools
+q4uwtmj             xz@5.8.3~pic build_system=autotools libs:=shared,static
+34zvrca         pkgconf@2.5.1 build_system=autotools
+iqi3j3s         python@3.14.5+bz2+ctypes+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic
+kknxowc             expat@2.8.3+libbsd+pic build_system=autotools
+ogeeaax                 libbsd@0.12.2 build_system=autotools
+4ouuokm                     libmd@1.1.0 build_system=autotools
+2e6wkbb             libffi@3.5.2 build_system=autotools
+amw5dle             openssl@3.6.1~docs+shared build_system=generic certs=mozilla
+xejzc6h                 ca-certificates-mozilla@2026-05-14 build_system=generic
+5muzmqz             sqlite@3.53.1+column_metadata+fts+rtree build_system=autotools
+qoscdci             util-linux-uuid@2.41 build_system=autotools
+
