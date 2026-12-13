@@ -1,0 +1,16 @@
+Sun Dec 13 00:41:00 MST 2026
+isotope
+Pull request: https://github.com/spack/spack-packages/pull/8260
+Status: Submitted and open
+Branch: sprng-build-fix
+Commit: 65ff46b887810778fbfa68d2f9bb63ac1fe59545
+commit 65ff46b887810778fbfa68d2f9bb63ac1fe59545
+Author: Daniel Topa <dantopa@gmail.com>
+Date:   Sun Dec 13 00:28:50 2026 -0700
+
+    sprng: restore MPI Fortran and modern C++ build compatibility
+
+ repos/spack_repo/builtin/packages/sprng/package.py |  18 +-
+ .../builtin/packages/sprng/sprng-identity.patch    |  58 +++++
+ .../builtin/packages/sprng/sprng-ignore.patch      | 240 +++++++++++++++++++++
+ 3 files changed, 302 insertions(+), 14 deletions(-)
