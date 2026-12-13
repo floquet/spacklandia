@@ -1,0 +1,90 @@
+ -   uld56bm  petsc@3.26.1~X~batch+cgns~complex~cuda~debug+double+examples~exodusii+fftw+fortran+fortran-bindings~giflib+hdf5+hpddm+hwloc+hypre~int64~jpeg~knl~kokkos~libpng+libyaml~memkind+metis~mkl-pardiso~ml~mmg~moab~mpfr+mpi+mumps+openmp~p4est~parmmg+ptscotch~random123~rocm~saws+scalapack+shared+strumpack+suite-sparse+superlu+superlu-dist~sycl~tetgen~valgrind~zoltan build_system=generic clanguage=C cxxstd=auto memalign=none platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+ -   qfnffco      ^cgns@4.5.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=Release generator=make patches=0ecd9e4 platform=linux os=ubuntu26.04 target=ivybridge %c=oneapi@2026.2.0
+[+]  peyeerv          ^cmake@3.31.12~doc+ncurses+ownlibs~qtgui build_system=generic build_type=Release platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  jnemmhn              ^curl@8.21.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs:=shared,static tls:=openssl platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  ljmvv2m                  ^nghttp2@1.67.1 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  aw5z5sp      ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  ht7aed4      ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.2.0
+[+]  qhdgdwg          ^gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  y3eye3v              ^binutils@2.47~debuginfod+gas~gprofng~headers~interwork+ld~libiberty~lto~nls~pgo+plugins build_system=autotools compress_debug_sections=zlib libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  5v5rraa              ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  6jfzsy7              ^gawk@5.4.1~nls build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  upuawfl              ^libtool@2.5.4 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  qxtkqjd                  ^file@5.46+static build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  tjpodkb              ^mpc@1.4.1 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  zfcfv6p              ^perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  zmwoqhb                  ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  zwezrct                  ^less@710 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  mjzmypw              ^texinfo@7.3~xs build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  2xa72yh          ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  p5vtnwc          ^libiconv@1.18 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+ -   jexzn47      ^fftw@3.3.11+mpi~openmp~pfft_patches+shared build_system=autotools precision:=double,float platform=linux os=ubuntu26.04 target=ivybridge %c,fortran=oneapi@2026.2.0
+[e]  jhfwru7      ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+[+]  uf7khoj      ^gmake@4.4.1~guile build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  zsyk4eq          ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[e]  ddalc2f          ^gcc@15.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+[+]  sz4fhdn          ^gcc-runtime@15.2.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+ -   f2mhtol      ^hdf5@1.14.6~cxx~fortran~hl~ipo~java~map+mpi+shared~subfiling~szip~threadsafe+tools api=default build_system=cmake build_type=Release generator=make patches=c0ca6f6 platform=linux os=ubuntu26.04 target=ivybridge %c=oneapi@2026.2.0
+[+]  uy75axo          ^pkgconf@3.0.10 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  a4mismi      ^hwloc@2.13.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static patches=b4db98b platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  qoexrwy          ^libpciaccess@0.17 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  ekfnv6t              ^util-macros@1.20.2 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge
+[+]  a2t2kzq          ^libxml2@2.15.3+pic~python+shared build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  jsaqbbv          ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches=7a351bc platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  3zibtrb          ^pkgconf@2.5.1 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+ -   pasu5ef      ^hypre@3.2.1~caliper~complex~cuda~debug+fortran~gptune~gpu-aware-mpi~gpu-profiling~int64~ipo+lapack~magma~mixedint+mpi~openmp~rocm+shared~superlu-dist~sycl~umpire~unified-memory build_system=cmake build_type=Release cxxstd=17 generator=make precision=double platform=linux os=ubuntu26.04 target=ivybridge %c,fortran=oneapi@2026.2.0
+[+]  ulmbfxd      ^intel-oneapi-compilers@2026.2.0~amd+envmods~fix_rt_linkage~nvidia build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[e]  ig45adz          ^gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+ -   wwwhcvp      ^intel-oneapi-mkl@2026.2.0+cluster+envmods~gfortran~ilp64+shared build_system=generic mpi_family=mpich threads=openmp platform=linux os=ubuntu26.04 target=ivybridge %c=oneapi@2026.2.0
+[+]  t4zqk54      ^intel-oneapi-mpi@2021.19.0~classic-names+envmods~external-libfabric~generic-names~ilp64 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  hjqpck3          ^gcc-runtime@16.0.1 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+ -   sb6fs6i      ^intel-oneapi-runtime@2026.2.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  pltrveg      ^libyaml@0.2.5 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  cmndzkk      ^metis@5.1.0~gdb~gkrand~int64~ipo~no_warning~petsc_patches~real64+shared build_system=cmake build_type=Release generator=make patches=4991da9,93a7903,b1225da platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.2.0
+ -   akxtyon      ^mumps@5.9.2~blr_mt+complex+double+float~incfort~int64+metis+mpi+openmp+parmetis~pkgconfig~ptscotch~scotch+shared build_system=generic patches=14f0694 platform=linux os=ubuntu26.04 target=ivybridge %c,fortran=oneapi@2026.2.0
+ -   yqwnpiz      ^parmetis@4.0.3~gdb~int64~ipo~petsc_patches+shared build_system=cmake build_type=Release generator=make patches=4f89253,50ed208,704b84f platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=oneapi@2026.2.0
+[+]  n2z3qw3      ^python@3.15.2+bz2+ctypes+curses+dbm~debug~freethreading+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~static~tests~tkinter+uuid+zlib+zstd build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  favg2ot          ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[e]  ky36uiq              ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+[+]  vazbx2v          ^expat@2.10.0+libbsd+pic build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  rlbydzm              ^libbsd@0.12.2 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  6h3rlsp                  ^libmd@1.3.0 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  6n4kqod          ^gdbm@1.26 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  o7j3ueh          ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  ukinbby              ^tar@1.35 build_system=autotools patches=85cb6b4 zip=pigz platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  sdxxv3e                  ^pigz@2.8 build_system=makefile platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  octk5qf          ^libffi@3.8.0 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  xkcc2xi          ^mpdecimal@2.5.1 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  iqcgwhp          ^openssl@3.6.1~docs+shared build_system=generic certs=mozilla platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  7vzp7ko              ^ca-certificates-mozilla@2026-05-14 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[e]  kclxe6m              ^perl@5.40.1~cpanm+opcode+open+shared+threads build_system=generic platform=linux os=ubuntu26.04 target=x86_64
+[+]  bw2niko          ^readline@8.3 build_system=autotools patches=21f0a03,72dee13,e273643 platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  hdve6yw          ^sqlite@3.54.1+column_metadata+fts+rtree build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  ak6lzmd          ^util-linux-uuid@2.42.4 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  yea5yaw          ^xz@5.8.3~pic build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  6db64k5          ^zstd@1.5.7+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+ -   suf2clr      ^scotch@7.0.18+compression+esmumps+fortran~int64~ipo~metis+mpi~mpi_thread~noarch+shared+threads build_system=cmake build_type=Release determinism=FIXED_SEED generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+[+]  4h64uud          ^bison@3.8.2~color build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  dy4t7se          ^flex@2.6.4+lex~nls build_system=autotools patches=f8b85a0 platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.2.0
+[+]  hvjowdq              ^autoconf@2.73 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge
+[+]  gqiao7r              ^automake@1.20 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  hgy5fds              ^findutils@4.10.0 build_system=autotools patches=440b954 platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  ifyizxg              ^help2man@1.49.3 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.2.0
+ -   b3dalh4      ^strumpack@8.1.0+butterflypack+c_interface~count_flops~cuda~ipo~magma+mpi+openmp+parmetis~rocm~scotch+shared+slate~task_timers+zfp build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+ -   yjub6i5          ^butterflypack@4.1.0~ipo+openmp+shared build_system=cmake build_type=Release generator=make patches=48ad9ac,a662fc5,c164600,c7a22ed,cf6c3ad platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+ -   5s2zmfy              ^arpack-ng@3.9.1~icb~ipo+mpi+shared build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+[+]  uay7c3o              ^sed@4.10 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+ -   kh5gjsa          ^slate@2025.05.28~cuda~ipo+mpi+openmp~rocm+shared~sycl build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+ -   lht7won              ^blaspp@2025.05.28~cuda~ipo+openmp~rocm+shared~sycl build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %cxx=oneapi@2026.2.0
+ -   wjzo2sa              ^lapackpp@2025.05.28~cuda~ipo~rocm+shared~sycl build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %cxx=oneapi@2026.2.0
+[+]  li2bit5          ^zfp@1.0.1~aligned~c~cuda~daz~fasthash~fortran~ipo~openmp~profile~python+shared~strided~tight-error~twoway+utilities bsws=64 build_system=cmake build_type=Release generator=make patches=7ed7556 round=never platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=gcc@16.2.0
+ -   yys5ksw      ^suite-sparse@7.14.1~cuda~graphblas~openmp+pic build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+[+]  j5ilhys          ^gmp@6.3.0+cxx build_system=autotools libs:=shared,static patches=28a6673 platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  jeoptkv          ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  yno6yxh              ^libsigsegv@2.15 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  d4bi65z          ^mpfr@4.2.2 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  4ttcie6              ^autoconf-archive@2024.10.16 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge
+ -   asohzsv      ^superlu@7.0.1+fortran~ipo+pic build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,fortran=oneapi@2026.2.0
+ -   3jmumyc      ^superlu-dist@9.2.1~cuda~int64~ipo~openmp+parmetis~rocm+shared build_system=cmake build_type=Release generator=make platform=linux os=ubuntu26.04 target=ivybridge %c,cxx,fortran=oneapi@2026.2.0
+[+]  mkt5nvt      ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+
