@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: (Apache-2.0 OR MIT)
 
 import glob
+import hashlib
 import os
 
 from spack.package import *
@@ -24,7 +25,7 @@ class Ftlc(Package):
     depends_on("cxx", type="build")
     depends_on("gcc@14:", type="build")
 
-    phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "install"]
+    phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "install"]
 
     def bootstrap_stage0(self, spec, prefix):
         cxx = Executable(self.compiler.cxx)
@@ -110,3 +111,20 @@ class Ftlc(Package):
         )
 
         print(f"Training compilations: {n}")
+
+    def bootstrap_stage2(self, spec, prefix):
+        compiler = Executable("./build/stage1")
+
+        flags = ["-std=c++23", "-O3", "-Wall", "-Wextra", "-Wno-unused-parameter"]
+
+        with open("build/gen/rtmemo.inc", "rb") as stream:
+            digest = hashlib.sha256(stream.read()).hexdigest()
+
+        memo = "-DFTLC_RTMEMO_IMAGE=" + digest
+
+        print(f"Runtime cache SHA-256: {digest}")
+
+        compiler(
+            *flags, memo, "-Isrc", "-Ibuild/gen",
+            "src/unity.cpp", "-static", "-o", "build/stage2"
+        )
