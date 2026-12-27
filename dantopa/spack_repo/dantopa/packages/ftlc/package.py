@@ -20,3 +20,28 @@ class Ftlc(Package):
 
     depends_on("cxx", type="build")
     depends_on("gcc@14:", type="build")
+
+    phases = ["bootstrap_stage0", "install"]
+
+    def bootstrap_stage0(self, spec, prefix):
+        cxx = Executable(self.compiler.cxx)
+
+        mkdirp("build/gen")
+
+        cxx("-std=c++23", "-O3", "src/tools/mkembed.cpp", "-o", "build/mkembed")
+
+        Executable("./build/mkembed")("src", "build/gen")
+
+        cxx(
+            "-std=c++23", "-O3", "-Isrc", "-Ibuild/gen",
+            "src/tools/mkimage.cpp", "-o", "build/mkimage"
+        )
+
+        Executable("./build/mkimage")(
+            "build/gen/libimage.bin", "build/gen/libimage_embed.cpp"
+        )
+
+        cxx(
+            "-std=c++23", "-O0", "-w", "-Isrc", "-Ibuild/gen",
+            "src/unity.cpp", "-static", "-o", "build/stage0"
+        )
