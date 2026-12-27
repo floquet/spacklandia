@@ -147,3 +147,7 @@ class Ftlc(Package):
         Executable("cmp")("build/stage2", "build/stage3")
 
         print("Verified binary fixed point: stage2 == stage3")
+
+    def install(self, spec, prefix):
+        mkdirp(prefix.bin)
+        install("build/stage2", join_path(prefix.bin, "ftlc"))
