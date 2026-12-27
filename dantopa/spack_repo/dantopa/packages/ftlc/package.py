@@ -25,6 +25,16 @@ class Ftlc(Package):
     depends_on("cxx", type="build")
     requires("%cxx=gcc@14:", msg="FTLC bootstrap requires GCC 14 or newer")
 
+    # FTLC requires AVX2 and BMI2 on x86-64.
+    # Minimum supported CPUs: Intel Haswell and AMD Excavator.
+    # See upstream docs/install.md.
+    # Use x86-64-v3 as a conservative architectural baseline.
+    # Reject unsupported targets before starting the bootstrap.
+    requires(
+        "target=x86_64_v3: platform=linux",
+        msg="FTLC requires x86-64-v3 or newer on Linux",
+    )
+
     phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "bootstrap_stage3", "install"]
 
     def bootstrap_stage0(self, spec, prefix):
