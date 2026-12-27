@@ -25,7 +25,7 @@ class Ftlc(Package):
     depends_on("cxx", type="build")
     depends_on("gcc@14:", type="build")
 
-    phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "install"]
+    phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "bootstrap_stage3", "install"]
 
     def bootstrap_stage0(self, spec, prefix):
         cxx = Executable(self.compiler.cxx)
@@ -128,3 +128,22 @@ class Ftlc(Package):
             *flags, memo, "-Isrc", "-Ibuild/gen",
             "src/unity.cpp", "-static", "-o", "build/stage2"
         )
+
+    def bootstrap_stage3(self, spec, prefix):
+        compiler = Executable("./build/stage2")
+
+        flags = ["-std=c++23", "-O3", "-Wall", "-Wextra", "-Wno-unused-parameter"]
+
+        with open("build/gen/rtmemo.inc", "rb") as stream:
+            digest = hashlib.sha256(stream.read()).hexdigest()
+
+        memo = "-DFTLC_RTMEMO_IMAGE=" + digest
+
+        compiler(
+            *flags, memo, "-Isrc", "-Ibuild/gen",
+            "src/unity.cpp", "-static", "-o", "build/stage3"
+        )
+
+        Executable("cmp")("build/stage2", "build/stage3")
+
+        print("Verified binary fixed point: stage2 == stage3")
