@@ -2,6 +2,9 @@
 #
 # SPDX-License-Identifier: (Apache-2.0 OR MIT)
 
+import glob
+import os
+
 from spack.package import *
 
 
@@ -21,7 +24,7 @@ class Ftlc(Package):
     depends_on("cxx", type="build")
     depends_on("gcc@14:", type="build")
 
-    phases = ["bootstrap_stage0", "bootstrap_stage1", "install"]
+    phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "install"]
 
     def bootstrap_stage0(self, spec, prefix):
         cxx = Executable(self.compiler.cxx)
@@ -70,3 +73,40 @@ class Ftlc(Package):
             *flags, "-Isrc", "-Ibuild/gen",
             "src/unity.cpp", "-static", "-o", "build/stage1"
         )
+
+    def train(self, spec, prefix):
+        top = os.getcwd()
+        compiler = Executable(join_path(top, "build", "stage1"))
+
+        mkdirp("build/rtmemo")
+
+        sources = sorted(glob.glob("src/tools/train/*.c"))
+        sources += sorted(glob.glob("src/tools/train/*.cpp"))
+
+        n = 0
+
+        for source in sources:
+            for optimization in ("-O0", "-O3"):
+                n += 1
+                record = join_path(top, "build", "rtmemo", str(n))
+
+                mkdirp(record)
+
+                print(f"Training {n:3d}: {optimization} {source}")
+
+                with working_dir("build/rtmemo"):
+                    compiler(
+                        optimization,
+                        join_path(top, source),
+                        "-o", os.devnull,
+                        extra_env={
+                            "FTLC_RTMEMO_RECORD": record,
+                            "FTLC_NOCACHE": "1",
+                        },
+                    )
+
+        Executable("./build/mkembed")(
+            "--rtmemo", "build/rtmemo", "build/gen"
+        )
+
+        print(f"Training compilations: {n}")
