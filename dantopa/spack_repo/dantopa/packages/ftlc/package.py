@@ -32,7 +32,8 @@ class Ftlc(Package):
     # Reject unsupported targets before starting the bootstrap.
     requires(
         "target=x86_64_v3: platform=linux",
-        msg="FTLC requires x86-64-v3 or newer on Linux",
+        msg="FTLC requires Linux and an x86-64-v3 CPU "
+            "(AVX2, BMI2; Intel Haswell, AMD Excavator, or newer)",
     )
 
     phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "bootstrap_stage3", "install"]
