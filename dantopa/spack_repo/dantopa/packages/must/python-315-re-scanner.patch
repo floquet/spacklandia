@@ -1,0 +1,36 @@
+--- a/externals/GTI/externals/PnMPI/externals/wrap/wrap.py
++++ b/externals/GTI/externals/PnMPI/externals/wrap/wrap.py
+@@ -552,7 +552,7 @@
+         super(OuterRegionLexer, self).__init__([
+             (r'{{',                     self.lbrace),
+             (r'}}',                     self.rbrace),
+-            (r'({(?!{)|}(?!})|[^{}])*', self.text)])
++            (r'(?:{(?!{)|}(?!})|[^{}])*', self.text)])
+     def lbrace(self, scanner, token): return self.make_token(LBRACE, token)
+     def rbrace(self, scanner, token): return self.make_token(RBRACE, token)
+     def text(self, scanner, token):   return self.make_token(TEXT, token)
+@@ -560,19 +560,19 @@
+ class OuterCommentLexer(OuterRegionLexer):
+     def __init__(self):
+         super(OuterRegionLexer, self).__init__([
+-            (r'/\*(.|[\r\n])*?\*/',                self.text),   # multiline comment
+-            (r'//(.|[\r\n])*?(?=[\r\n])',          self.text),   # single line comment
++            (r'/\*(?:.|[\r\n])*?\*/',                self.text),   # multiline comment
++            (r'//(?:.|[\r\n])*?(?=[\r\n])',          self.text),   # single line comment
+             (r'{{',                                self.lbrace),
+             (r'}}',                                self.rbrace),
+-            (r'({(?!{)|}(?!})|/(?![/*])|[^{}/])*', self.text)])
++            (r'(?:{(?!{)|}(?!})|/(?![/*])|[^{}/])*', self.text)])
+ 
+ class InnerLexer(OuterRegionLexer):
+     def __init__(self):
+         super(OuterRegionLexer, self).__init__([
+             (r'{{',                               self.lbrace),
+             (r'}}',                               self.rbrace),
+-            (r'(["\'])?((?:(?!\1)[^\\]|\\.)*)\1', self.quoted_id),
+-            (r'([^\s]+)',                         self.identifier),
++            (r"""(?:"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')""", self.quoted_id),
++            (r'[^\s]+',                         self.identifier),
+             (r'\s+', None)])
+     def identifier(self, scanner, token): return self.make_token(IDENTIFIER, token)
+     def quoted_id(self, scanner, token):

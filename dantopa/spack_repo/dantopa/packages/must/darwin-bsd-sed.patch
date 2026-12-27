@@ -1,0 +1,11 @@
+--- a/utility/mustrun2.sh
++++ b/utility/mustrun2.sh
+@@ -454,7 +454,7 @@
+     local switch
+     for switch in $np_arg
+     do
+-      local pTemp=`echo " ${options_pre_marker}" | sed -e "s/[[:space:]]${switch}[[:space:]]\([^[:space:]]\{1,\}\).*\|./\1/g"`
++      local pTemp=$(echo " ${options_pre_marker}" | sed -n -e "s/.*[[:space:]]${switch}[[:space:]]\([^[:space:]]\{1,\}\).*/\1/p")
+       
+       if [ -n "$pTemp" ]
+       then

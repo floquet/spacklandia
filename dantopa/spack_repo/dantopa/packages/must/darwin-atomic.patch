@@ -1,0 +1,24 @@
+--- a/externals/GTI/cmakemodules/HelperMacros.cmake
++++ b/externals/GTI/cmakemodules/HelperMacros.cmake
+@@ -88,7 +88,9 @@
+     IF ( TARGET generate )
+         add_dependencies(${targetname} generate)
+     ENDIF ()
+-    target_link_libraries(${targetname} atomic)
++    IF (NOT APPLE)
++        target_link_libraries(${targetname} atomic)
++    ENDIF ()
+ ENDMACRO (GTI_MAC_ADD_MODULE)
+ 
+ MACRO (GTI_MAC_ADD_MODULE_UNPATCHED targetname sources language)
+@@ -126,7 +128,9 @@
+     IF ( TARGET generate )
+         add_dependencies(${targetname} generate)
+     ENDIF ()
+-    target_link_libraries(${targetname} atomic)
++    IF (NOT APPLE)
++        target_link_libraries(${targetname} atomic)
++    ENDIF ()
+ ENDMACRO (GTI_MAC_ADD_MODULE_UNPATCHED)
+ 
+ 

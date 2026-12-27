@@ -1,0 +1,11 @@
+--- a/modules/TSan/Messages/OnReportLoader.cpp
++++ b/modules/TSan/Messages/OnReportLoader.cpp
+@@ -1,7 +1,7 @@
+ #include <stdio.h>
+ #include <stdlib.h>
+ 
+-#if (defined __linux__) || (defined linux) || (defined __linux)
++#if (defined __APPLE__) || (defined __MACH__) || (defined __linux__) || (defined linux)
+ #include <dlfcn.h>
+ #endif
+ 

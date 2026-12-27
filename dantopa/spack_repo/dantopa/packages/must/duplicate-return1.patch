@@ -1,0 +1,16 @@
+--- a/specifications/must_resource_track.xml
++++ b/specifications/must_resource_track.xml
+@@ -1372,13 +1372,6 @@
+             </operation-arguments>
+             <source-template>int RETURN = 0;</source-template>
+         </operation>
+-        <operation return-type="int" name="return1">
+-            <extra-headers>
+-            </extra-headers>
+-            <operation-arguments>
+-            </operation-arguments>
+-            <source-template>int RETURN = 1;</source-template>
+-        </operation>
+         <operation return-type="int" name="derefInt">
+             <extra-headers>
+             </extra-headers>

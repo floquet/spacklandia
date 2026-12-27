@@ -1,0 +1,19 @@
+--- a/prebuild/CMakeLists.txt
++++ b/prebuild/CMakeLists.txt
+@@ -14,6 +14,7 @@
+ 
+ 
+ MACRO ( MUST_PREBUILD_CONFIGURATION targetname mustparameter)
++    separate_arguments(mustargs UNIX_COMMAND "${mustparameter}")
+     cmake_parse_arguments(PREBUILD_ARGS "EXCLUDE_FROM_PREBUILDS" "DEST" "" ${ARGN})
+ 
+     FILE (GLOB_RECURSE specs "${CMAKE_SOURCE_DIR}/specifications/*.xml")
+@@ -25,7 +26,7 @@
+     
+     ADD_CUSTOM_TARGET ( 
+         ${targetname}
+-        COMMAND ${CMAKE_COMMAND} -E env ${envvars} ${BASH} ${CMAKE_BINARY_DIR}/utility/mustrun ${mustparameter}
++        COMMAND ${CMAKE_COMMAND} -E env ${envvars} ${BASH} ${CMAKE_BINARY_DIR}/utility/mustrun ${mustargs}
+         --must:inbuilddir --must:mode prepare --must:quiet
+         --must:temp ${CMAKE_CURRENT_BINARY_DIR}/temp_${targetname}
+         DEPENDS ${CMAKE_SOURCE_DIR}/utility/mustrun2.sh ${specs}
