@@ -23,7 +23,7 @@ class Ftlc(Package):
     version("0.4.25", sha256="b1d0110cf153bf208a4c765df5a8afde210cadff5aebffedf4e4a8e40d6f76aa")
 
     depends_on("cxx", type="build")
-    depends_on("gcc@14:", type="build")
+    requires("%cxx=gcc@14:", msg="FTLC bootstrap requires GCC 14 or newer")
 
     phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "bootstrap_stage3", "install"]
 
