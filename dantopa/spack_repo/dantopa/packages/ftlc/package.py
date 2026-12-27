@@ -33,7 +33,8 @@ class Ftlc(Package):
     requires(
         "target=x86_64_v3: platform=linux",
         msg="FTLC requires Linux and an x86-64-v3 CPU "
-            "(AVX2, BMI2; Intel Haswell, AMD Excavator, or newer)",
+            "(AVX2, BMI2; Intel Haswell, AMD Excavator, or newer). "
+            "See https://github.com/rysana-os/ftlc/blob/0.4.25/docs/install.md",
     )
 
     phases = ["bootstrap_stage0", "bootstrap_stage1", "train", "bootstrap_stage2", "bootstrap_stage3", "install"]
