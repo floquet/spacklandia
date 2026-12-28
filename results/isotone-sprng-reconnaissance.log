@@ -1,0 +1,72 @@
+notes/spacklandia-builder-design.md:25:The immediate need is to run SPRNG on isotope for parallel random-number testing and long-duration numerical experiments. That need should not be made contingent on completing the builder, module hierarchy, SQL schema, or distributed infrastructure.
+notes/spacklandia-builder-design.md:27:The longer-term builder project is parked by this memorandum. Resume it when it is useful, not as a prerequisite to the SPRNG research.
+notes/spacklandia-builder-design.md:48:### 2.2 SPRNG: good news
+notes/spacklandia-builder-design.md:50:SPRNG is **already installed** in genesis. It was invisible to a query against the main Spack instance. This is a concrete use case for Observatory: hostname alone cannot distinguish installations on a machine with multiple Spack roots.
+notes/spacklandia-builder-design.md:54:| Package | SPRNG 5.0 |
+notes/spacklandia-builder-design.md:55:| Spec | `sprng@5.0+fortran+mpi` |
+notes/spacklandia-builder-design.md:62:| SPRNG full DAG hash | `ty3irhdrphtzkasveltlrw2q74nsixus` |
+notes/spacklandia-builder-design.md:64:| Installation prefix | `/home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-ty3irhdrphtzkasveltlrw2q74nsixus` |
+notes/spacklandia-builder-design.md:73:**What is proved:** Spack reports an installed, patched SPRNG build, including Fortran and MPI support.
+notes/spacklandia-builder-design.md:82:sprng_prefix=$("$s" location -i /ty3irhd)
+notes/spacklandia-builder-design.md:83:printf 'SPRNG prefix: %s\n' "$sprng_prefix"
+notes/spacklandia-builder-design.md:84:find "$sprng_prefix" -maxdepth 3 -type f | sort
+notes/spacklandia-builder-design.md:87:Inspect headers, library names, and any installed demonstration programs before constructing the link line. Use the compiler and MPI from the recorded DAG, not whichever happen to be active in another Spack installation. Then compile a minimal serial test and a minimal MPI test, record seeds and stream identifiers, and verify actual execution. There is no need to rebuild SPRNG merely to begin these experiments.
+notes/spacklandia-builder-design.md:95:| [8260](https://github.com/spack/spack-packages/pull/8260) | SPRNG: restore MPI Fortran and modern C++ build compatibility | Open; updated commit `6c7b277`; requested patch documentation included |
+notes/spacklandia-builder-design.md:99:SPRNG's PR renames legacy functions that collide with `std::ignore` (C++17-era build context) and `std::identity` (C++20); the comments explain why these patches are needed. It also sets F77 to the MPI Fortran compiler, alongside FC, and removes obsolete binding checks. This is a useful case study for recording recipe and patch provenance.
+notes/spacklandia-builder-design.md:118:The upstream CI style check for PR 8260 passed. Local developer-tool bootstrap is therefore not a blocker for either that PR or using the existing SPRNG installation.
+notes/spacklandia-builder-design.md:297:        sprng/
+notes/spacklandia-builder-design.md:321:For First Light, use the existing SPRNG build's requirements as a starting point: SPRNG 5.0 with Fortran and MPI, GCC 16.2.0, MPICH 5.0.2, Ivy Bridge on isotope. These are observed facts, not proof that another revision can immediately concretize the same abstract constraints. Copy no DAG hash into a manifest as a substitute for understanding the desired experiment.
+notes/spacklandia-builder-design.md:491:  "campaign_definition": "sprng",
+notes/spacklandia-builder-design.md:508:- Where is SPRNG installed on isotope, and which exact compiler and MPI were used?
+notes/spacklandia-builder-design.md:533:6. In a clean shell, use only the intended module search tree; load the compiler, MPI and SPRNG as the hierarchy requires.
+notes/spacklandia-builder-design.md:534:7. Verify actual compiler/MPI paths and SPRNG include/library discovery.
+notes/spacklandia-builder-design.md:546:| 0: Recover SPRNG | Unblock immediate science | Existing genesis spec, prefix, compiler, MPI identified; serial and MPI executable verified separately |
+notes/spacklandia-builder-design.md:550:| 4: Observatory ingest | Connect build evidence to useful queries | Import demonstrator and answer where SPRNG is installed, how built, and dependency identity |
+notes/spacklandia-builder-design.md:580:2. Confirm the immediate scientific need and whether the genesis SPRNG tests have been completed.
+notes/spacklandia-builder-design.md:620:These are legitimate future design decisions, not prerequisites to using SPRNG.
+notes/spacklandia-builder-design.md:628:For now: get SPRNG running, collect numerical results, and return to the builder when ready.
+notes/spacklandia-external-storage-II.md:25:The triggering incident was a successful 14-image SPRNG/OpenCoarrays computation accompanied by repeated Hydra warnings:
+notes/spacklandia-external-storage-II.md:439:- [ ] SPRNG/OpenCoarrays application runs without the original Hydra warnings.
+notes/spacklandia-external-storage.md:25:The triggering incident was a successful 14-image SPRNG/OpenCoarrays computation accompanied by repeated Hydra warnings:
+notes/spacklandia-external-storage.md:263:- [ ] SPRNG/OpenCoarrays application runs without the original Hydra warnings.
+notes/toolchain-spack-vs-ubuntu.md:4:**Active Stack:** Spack `GCC 16.2.0` + `MPICH 5.0.2` + `OpenCoarrays 2.11.0` + `SPRNG 5.0`
+notes/toolchain-spack-vs-ubuntu.md:13:2. **Libraries Absent from Ubuntu Repositories (`SPRNG 5.0`)**
+notes/toolchain-spack-vs-ubuntu.md:14:   - Ubuntu does not package `SPRNG 5.0` built against our `GCC 16.2.0` / `MPICH 5.0.2` ABI.
+notes/toolchain-spack-vs-ubuntu.md:15:   - Spack builds `SPRNG 5.0` from source (`spack load /tncglga`) and exports `SPRNG_ROOT` cleanly so `mSPRNG` binds via `iso_c_binding` without header or ABI drift.
+notes/toolchain-spack-vs-ubuntu.md:22:   - `grumble-env-setup.sh` logs exact Spack hashes, `SPRNG_ROOT`, `compiler_version()`, and `compiler_options()` on every run.
+pull-requests/sprng-build/pull-request.md:3:This PR restores build compatibility for SPRNG 5.0 with modern GCC and MPICH toolchains, including Fortran support.
+pull-requests/sprng-build/pull-request.md:5:Four successive build failures were identified and corrected on isotone. The resulting recipe and patches were independently verified on isotope using pristine SPRNG 5.0 source.
+pull-requests/sprng-build/pull-request.md:12:spack install sprng@5.0 +fortran +mpi %gcc@16.2 ^mpich
+pull-requests/sprng-build/pull-request.md:34:| SPRNG | 5.0 | 5.0 |
+pull-requests/sprng-build/pull-request.md:38:- [isotone](https://github.com/floquet/spacklandia/blob/204036c/pull-requests/sprng-build/provenance/isotone-hardware.txt)
+pull-requests/sprng-build/pull-request.md:39:- [isotope](https://github.com/floquet/spacklandia/blob/204036c/pull-requests/sprng-build/provenance/isotope-hardware.txt)
+pull-requests/sprng-build/pull-request.md:51:SPRNG 5.0 source archive SHA-256:
+pull-requests/sprng-build/pull-request.md:62:  File ".../sprng/package.py", line 59, in mpicxx_check
+pull-requests/sprng-build/pull-request.md:64:RuntimeError: SPRNG requires a mpi Cxx bindings to build
+pull-requests/sprng-build/pull-request.md:69:**Correction:** Remove the obsolete `mpicxx_check` hook. SPRNG uses the C MPI interface from C++.
+pull-requests/sprng-build/pull-request.md:71:[Original failure log](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/spack-stage-sprng-5.0-22voxekacfivuw2o7gquoerig7fsgixz-t6ges47d.log#L14-L17)
+pull-requests/sprng-build/pull-request.md:93:[Configuration failure log](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/spack-stage-sprng-5.0-2cg7yrt4vkdzauyddadio6ebziehoksr-zk439zoi.log#L84-L91)
+pull-requests/sprng-build/pull-request.md:95:[Autoconf diagnostic log](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/config-2cg7yrt.log)
+pull-requests/sprng-build/pull-request.md:111:**Cause:** SPRNG's test reporting function `ignore` conflicts with `std::ignore`.
+pull-requests/sprng-build/pull-request.md:113:**Correction:** Rename the local function to `sprng_ignore` and update the corresponding `report` macro in all twelve affected C++ verification sources.
+pull-requests/sprng-build/pull-request.md:115:[Compilation failure log](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot-ptqe34mo.log#L347-L377)
+pull-requests/sprng-build/pull-request.md:117:[Patch: sprng-ignore.patch](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/patches/sprng-ignore.patch)
+pull-requests/sprng-build/pull-request.md:130:**Cause:** SPRNG's local `identity` function conflicts with `std::identity`, introduced in C++20.
+pull-requests/sprng-build/pull-request.md:132:**Correction:** Rename the function to `sprng_identity` in both the serial and MPI collision tests.
+pull-requests/sprng-build/pull-request.md:134:[Compilation failure log](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/spack-stage-sprng-5.0-qee346e4oh7bz7lhbs2uygqqlu33moot-35ekberg.log#L455-L466)
+pull-requests/sprng-build/pull-request.md:136:[Patch: sprng-identity.patch](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/patches/sprng-identity.patch)
+pull-requests/sprng-build/pull-request.md:142:After applying the four corrections, SPRNG successfully compiled and installed.
+pull-requests/sprng-build/pull-request.md:145:[+] qee346e sprng@5.0
+pull-requests/sprng-build/pull-request.md:156:Both patches were checked against pristine SPRNG 5.0 source before deployment.
+pull-requests/sprng-build/pull-request.md:162:    sprng@5.0 +fortran +mpi %gcc@16.2 ^mpich
+pull-requests/sprng-build/pull-request.md:168:[+] ty3irhd sprng@5.0
+pull-requests/sprng-build/pull-request.md:182:[Experimental concretization specification](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/provenance/sprng-qee346e.json)
+pull-requests/sprng-build/pull-request.md:184:[Independent concretization transcript](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/provenance/sprng-isotope.ansi)
+pull-requests/sprng-build/pull-request.md:186:[Independent installation transcript](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/sprng-isotope-install.ansi)
+pull-requests/sprng-build/pull-request.md:190:Subsequent numerical verification identified two additional issues in the distributed SPRNG test infrastructure.
+pull-requests/sprng-build/pull-request.md:198:[Diagnostic evidence](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/sprng-isotope-lcg-collision.txt)
+pull-requests/sprng-build/pull-request.md:213:[Diagnostic evidence](https://github.com/floquet/spacklandia/blob/1b0189d/pull-requests/sprng-build/logs/sprng-isotope-mlfg-reference.txt)
+pull-requests/sprng-build/pull-request.md:221:[SPRNG 5.0 build investigation](https://github.com/floquet/spacklandia/tree/204036c/pull-requests/sprng-build)
+pull-requests/sprng-build/sprng restore build compatibility.md:1:# sprng: restore build compatibility with modern GCC and MPI
+pull-requests/sprng-build/sprng restore build compatibility.md:5:Restore SPRNG 5.0 buildability with modern GCC and MPICH toolchains, including Fortran support.
+pull-requests/sprng-build/sprng restore build compatibility.md:33:This PR restores buildability. It does not claim complete numerical certification of SPRNG 5.0.

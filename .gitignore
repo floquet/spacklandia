@@ -28,7 +28,6 @@ __pycache__/
 *.py[cod]
 
 # Logs
-*.log
 
 # Spack source mirrors & archives (keep out of Git)
 *.tar.gz
@@ -38,7 +37,6 @@ __pycache__/
 
 # LaTeX intermediate build artifacts (keep .tex and .pdf)
 *.aux
-*.log
 *.nav
 *.out
 *.snm
