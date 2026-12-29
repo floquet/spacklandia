@@ -1,0 +1,18 @@
+Mon Dec 28 21:30:20 MST 2026, [1menvironments/spack-env-caf-sprng.sh(B[m
+
+Step 1: Verify host and directory
+
+  Substep 1.1: isotone:/home/dantopa/repos-isotone/github/spacklandia
+
+Step 2: Initialize Spack
+
+  Substep 2.1: Spack already initialized.
+
+Step 3: Load Spack GCC, OpenCoarrays and SPRNG packages
+
+  Substep 3.1: spack load gcc@16.2.0
+[1;31m==>[0m Error: gcc@16.2.0 matches multiple packages.
+  Matching packages:
+    [2mqlp4wxg[0m gcc[0;36m@16.2.0[0m[0;35m platform=linux[0m[0;35m os=ubuntu26.04[0m[0;35m target=skylake[0m[0;32m %c,cxx=gcc@16.0.1[0m
+    [2mygaqcmp[0m gcc[0;36m@16.2.0[0m[0;35m platform=linux[0m[0;35m os=ubuntu26.04[0m[0;35m target=skylake[0m[0;32m %c,cxx=gcc@16.2.0[0m
+  Use a more specific spec (e.g., prepend '/' to the hash).
