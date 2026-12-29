@@ -1,0 +1,32 @@
+-- linux-ubuntu26.04-skylake / %c,cxx=gcc@16.0.1 ----------------
+nzttac4 gcc@14.4.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' patches=8b79314
+luuupz5 gcc@15.3.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+qlp4wxg gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+
+-- linux-ubuntu26.04-skylake / %c,cxx=gcc@16.2.0 ----------------
+ygaqcmp gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~lto~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+
+-- linux-ubuntu26.04-x86_64 / no compilers ----------------------
+qfiac47 gcc@14.3.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+ddalc2f gcc@15.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+nfczfqn gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran'
+wy763hc gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran'
+-- linux-ubuntu26.04-skylake / %c,cxx,fortran=gcc@15.2.0 --------
+idgak5g mpich@5.0.1~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+
+-- linux-ubuntu26.04-skylake / %c,cxx,fortran=gcc@16.0.1 --------
+noc3wo4 mpich@5.0.1~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+
+-- linux-ubuntu26.04-skylake / %c,cxx,fortran=gcc@16.2.0 --------
+jjgdsd7 mpich@5.0.2~argobots~cuda+fortran+hwloc+hydra~level_zero+libxml2~mpi5-abi+pci~rocm+romio~slurm~vci~verbs+wrapperrpath~xpmem build_system=autotools datatype-engine=auto device=ch4 netmod=ofi pmi=default
+-- linux-ubuntu26.04-skylake / %c,fortran=gcc@16.0.1 ------------
+22ph4u2 opencoarrays@2.11.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make
+
+-- linux-ubuntu26.04-skylake / %c,fortran=gcc@16.2.0 ------------
+p7c5umr opencoarrays@2.11.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make
+-- linux-ubuntu26.04-skylake / %c,cxx,fortran=gcc@16.2.0 --------
+uyxok6k sprng@5.0+fortran~mpi build_system=autotools patches=435b83b,f25bce0
+qee346e sprng@5.0+fortran+mpi build_system=autotools
+-- linux-ubuntu26.04-skylake / %c,cxx=gcc@16.0.1 ----------------
+vwv4szw hwloc@2.13.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static patches=b4db98b
+lyueru7 hwloc@2.13.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs:=shared,static patches=b4db98b
