@@ -37,23 +37,24 @@ new_step "Verify host and directory"
 sub_step "$(hostname):$(pwd)"
 
 new_step "Initialize Spack"
-if ! command -v spack >/dev/null 2>&1; then
-    sub_step "Sourcing ${HOME}/spacktivity/genesis/share/spack/setup-env.sh"
-    source "${HOME}/spacktivity/genesis/share/spack/setup-env.sh"
+if [ "$(type -t spack)" != function ]; then
+    sub_step "ERROR: Spack is not initialized."
+    return 1
 else
     sub_step "Spack already initialized."
 fi
 
 new_step "Load Spack OpenCoarrays and SPRNG packages"
-CAF_HASH="/f3bx4xz"     # opencoarrays@2.11.0 (gcc@16.2.0 + mpich@5.0.2)
-SPRNG_HASH="/tncglga"   # sprng@5.0 (gcc@16.2.0 + mpich@5.0.2)
-sub_step "spack load ${CAF_HASH}    # opencoarrays@2.11.0"
-spack load "${CAF_HASH}"
-sub_step "spack load ${SPRNG_HASH}  # sprng@5.0"
-spack load "${SPRNG_HASH}"
+CAF_SPEC="opencoarrays@2.11.0 %gcc@16.2.0 ^mpich@5.0.2"
+SPRNG_SPEC="sprng@5.0+fortran~mpi %gcc@16.2.0"
+sub_step "spack load ${CAF_SPEC}    # opencoarrays@2.11.0"
+spack load "${CAF_SPEC}" || return 1
+sub_step "spack load ${SPRNG_SPEC}  # sprng@5.0"
+spack load "${SPRNG_SPEC}" || return 1
 
 new_step "Configure environment paths"
-export SPRNG_ROOT="${HOME}/spacktivity/genesis/opt/spack/linux-alderlake/sprng-5.0-tncglgacp5hle4b6ed6rge75z3no2eaj"
+SPRNG_ROOT=$(spack location -i "${SPRNG_SPEC}") || return 1
+export SPRNG_ROOT
 export TMPDIR="${HOME}/spack-tmp"
 mkdir -p "${TMPDIR}"
 sub_step "SPRNG_ROOT = ${SPRNG_ROOT}"

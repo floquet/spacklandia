@@ -37,17 +37,17 @@ new_step "Verify host and directory"
 sub_step "$(hostname):$(pwd)"
 
 new_step "Initialize Spack"
-if ! command -v spack >/dev/null 2>&1; then
-    sub_step "Sourcing ${HOME}/spacktivity/genesis/share/spack/setup-env.sh"
-    source "${HOME}/spacktivity/genesis/share/spack/setup-env.sh"
+if [ "$(type -t spack)" != function ]; then
+    sub_step "ERROR: Spack is not initialized."
+    return 1
 else
     sub_step "Spack already initialized."
 fi
 
 new_step "Load Spack OpenCoarrays package"
-CAF_HASH="/f3bx4xz"   # opencoarrays@2.11.0 (gcc@16.2.0 + mpich@5.0.2)
-sub_step "spack load ${CAF_HASH}  # opencoarrays@2.11.0"
-spack load "${CAF_HASH}"
+CAF_SPEC="opencoarrays@2.11.0 %gcc@16.2.0 ^mpich@5.0.2"
+sub_step "spack load ${CAF_SPEC}  # opencoarrays@2.11.0"
+spack load "${CAF_SPEC}" || return 1
 
 new_step "Configure scratch directory"
 export TMPDIR="${HOME}/spack-tmp"
