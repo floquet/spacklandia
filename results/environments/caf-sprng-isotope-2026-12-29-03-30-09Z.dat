@@ -1,0 +1,31 @@
+Mon Dec 28 20:30:09 MST 2026, [1m/home/dantopa/repos-isotope/github/spacklandia/environments/spack-env-caf-sprng.sh(B[m
+
+Step 1: Verify host and directory
+
+  Substep 1.1: isotope:/home/dantopa/repos-isotope/github/spacklandia
+
+Step 2: Initialize Spack
+
+  Substep 2.1: Spack already initialized.
+
+Step 3: Load Spack OpenCoarrays and SPRNG packages
+
+  Substep 3.1: spack load opencoarrays@2.11.0 %gcc@16.2.0 ^mpich@5.0.2    # opencoarrays@2.11.0
+
+  Substep 3.2: spack load sprng@5.0+fortran~mpi %gcc@16.2.0  # sprng@5.0
+
+Step 4: Configure environment paths
+
+  Substep 4.1: SPRNG_ROOT = /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/sprng-5.0-hjb24beq3ubjo7dgvsakz67x3zi55cap
+
+  Substep 4.2: TMPDIR     = /home/dantopa/spack-tmp
+
+Step 5: Verify active CAF + SPRNG toolchain
+
+  Substep 5.1: spack:   1.3.0.dev0 (91a4d9431495eeca562ec4cbb4590b8c3220724c)
+
+  Substep 5.2: caf:     /home/dantopa/spacktivity/genesis/opt/spack/linux-ivybridge/opencoarrays-2.11.0-j4xcv4izextyykkibi6j37ki5qq35zle/bin/caf
+
+  Substep 5.3: mpifort: GNU Fortran (Spack GCC) 16.2.0
+
+Total elapsed time: 00:03 (MM:SS)

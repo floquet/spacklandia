@@ -1,0 +1,21 @@
+[1mMon Nov 16 07:49:11 PM MST 2026 ./fetch-pagmo2-mirror-tarball.sh(B[m
+================================================================================
+FETCH & REGISTER OFFLINE PAGMO2 SPACK MIRROR
+================================================================================
+Host:         isotope
+Repository:   floquet/spacklandia
+Release Tag:  pagmo2-mirror-v1
+Target Dir:   /home/dantopa
+Mirror Name:  pagmo2-local -> /home/dantopa/pagmo2-mirror
+--------------------------------------------------------------------------------
+[1/4] Downloading release assets into /home/dantopa ...
+[2/4] Verifying SHA-256 checksum ...
+/home/dantopa/pagmo2-mirror.tar.gz: OK
+[3/4] Extracting pagmo2-mirror.tar.gz into /home/dantopa ...
+[4/4] Registering Spack mirror 'pagmo2-local' ...
+WARNING: 'spack' not found in PATH; skipped 'spack mirror add'.
+         Once Spack is sourced, run:
+         spack mirror add pagmo2-local file:///home/dantopa/pagmo2-mirror
+--------------------------------------------------------------------------------
+SUCCESS: Offline pagmo2 mirror verified and unpacked in 59s.
+================================================================================
