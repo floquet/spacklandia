@@ -1,15 +1,14 @@
 #!/usr/bin/env bash
-printf "%s\n" "$(date), $(tput bold)${BASH_SOURCE[0]}$(tput sgr0)"
 
 start_time=$SECONDS
-repository="$HOME/repos-${HOSTNAME}/github/spacklandia"
-log="${repository}/results/spack-installations-${HOSTNAME}.log"
+host=$(hostname -s)
+repository=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+log="$repository/results/spack-installations-${host}.log"
 
-cd "$repository" || exit 1
-mkdir -p results
+mkdir -p "$repository/results"
 
 {
-    printf "\n%s\n" "$(date)"
+    printf "\n%s, %s\n" "$(date)" "${BASH_SOURCE[0]}"
     hostname -s
     pwd
 
@@ -52,9 +51,6 @@ mkdir -p results
         sort -u
     )
 
-    printf "\nElapsed: %02d:%02d:%02d (HH:MM:SS)\n" \
-        "$(( (SECONDS-start_time)/3600 ))" \
-        "$(( (SECONDS-start_time)%3600/60 ))" \
-        "$(( (SECONDS-start_time)%60 ))"
+    printf "\nElapsed: %d seconds\n" "$((SECONDS-start_time))"
 
 } 2>&1 | tee -a "$log"
