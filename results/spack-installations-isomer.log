@@ -1,0 +1,22 @@
+
+Thu Dec 31 12:26:16 MST 2026, ./scripts/spack-installation-census.sh
+isomer
+/home/dantopa/repos-isomer/github/spacklandia
+
+=== Active Spack ===
+SPACK_ROOT: unset
+
+=== Discovered Spack installations ===
+
+=== /home/dantopa/spacktivity/genesis ===
+1.3.0.dev0 (161e95917966efaf6f064bb73a64cdc683ab8ebe)
+develop
+161e959179 Merge branch 'develop' of https://github.com/spack/spack into develop
+origin	git@github.com:floquet/spack.git (fetch)
+origin	git@github.com:floquet/spack.git (push)
+upstream	https://github.com/spack/spack.git (fetch)
+upstream	https://github.com/spack/spack.git (push)
+[+] dantopa    v2.7    /home/dantopa/repos-isomer/github/spacklandia/spack_repo/dantopa
+[+] builtin    v2.2    /home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin
+
+Elapsed: 14 seconds
