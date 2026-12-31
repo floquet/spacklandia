@@ -1,0 +1,47 @@
+
+Thu Dec 31 12:29:10 MST 2026
+isotope
+/home/dantopa/repos-isotope/github/spacklandia
+
+=== Active Spack ===
+SPACK_ROOT: /home/dantopa/spacktivity/genesis
+spack
+
+=== Discovered Spack installations ===
+
+=== /home/dantopa/spack ===
+1.3.0.dev0 (3a1be26f69c09a1bd289b3d0b9f49cd4baa05127)
+develop
+3a1be26 CI: update for packages refactor in #7743 (#53456)
+origin	https://github.com/spack/spack.git (fetch)
+origin	https://github.com/spack/spack.git (push)
+[+] dantopa    v2.7    /home/dantopa/repos-isotope/github/spacklandia/dantopa/spack_repo/dantopa
+[+] builtin    v2.2    /home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin
+
+=== /home/dantopa/spacktivity/genesis ===
+1.3.0.dev0 (91a4d9431495eeca562ec4cbb4590b8c3220724c)
+develop
+91a4d94 buildcache update-index: speed up views of large environments (#53534)
+origin	https://github.com/spack/spack.git (fetch)
+origin	https://github.com/spack/spack.git (push)
+[+] dantopa    v2.7    /home/dantopa/repos-isotope/github/spacklandia/dantopa/spack_repo/dantopa
+[+] builtin    v2.2    /home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin
+
+=== /home/dantopa/spacktivity/spack-development ===
+1.3.0.dev0 (a94a38fc9a0cd37f67a2799a09717ef95238dcf2)
+develop
+a94a38fc9a installer: forward the output of a build from its start (#53515)
+origin	https://github.com/spack/spack.git (fetch)
+origin	https://github.com/spack/spack.git (push)
+[+] dantopa    v2.7    /home/dantopa/repos-isotope/github/spacklandia/dantopa/spack_repo/dantopa
+[+] builtin    v2.2    /home/dantopa/.local/share/spack/package_repos/fncqgg4/repos/spack_repo/builtin
+
+=== /home/dantopa/spacktivity/spack-isotope ===
+1.3.0.dev0 (b3a8d00cddd2735db8bf8707d62f8c2da986d231)
+develop
+b3a8d00 Merge branch 'develop' of https://github.com/spack/spack into develop
+origin	https://github.com/spack/spack.git (fetch)
+origin	https://github.com/spack/spack.git (push)
+[+] builtin    v2.2    /home/dantopa/.spack/package_repos/fncqgg4/repos/spack_repo/builtin
+
+Elapsed: 00:00:34 (HH:MM:SS)
